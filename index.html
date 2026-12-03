@@ -1,0 +1,562 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Second Chapter 50 Plus؛ جامعه‌ای برای زندگی مستقل، پویا و همراه با آرامش برای افراد بالای ۵۰ سال.">
+  <title>Second Chapter 50 Plus | فصل دوم زندگی</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --green: #234b3b;
+      --green2: #38644d;
+      --cream: #f7f5ed;
+      --gold: #c5a66b;
+      --text: #29372f;
+      --muted: #68746c;
+      --white: #fff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Vazirmatn', sans-serif;
+      color: var(--text);
+      background: var(--cream);
+      line-height: 1.9;
+    }
+    a { color: inherit; text-decoration: none; }
+    button { font-family: inherit; }
+    .container { width: min(1120px, 91%); margin: auto; }
+    header {
+      background: rgba(255,255,255,.97);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      box-shadow: 0 2px 15px #172c1b12;
+    }
+    nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .logo {
+      color: var(--green);
+      font-size: 19px;
+      font-weight: 800;
+      direction: ltr;
+      white-space: nowrap;
+    }
+    .logo span { color: var(--gold); }
+    .nav-links {
+      display: flex;
+      gap: 22px;
+      align-items: center;
+      font-size: 13px;
+      flex-wrap: wrap;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .menu-btn {
+      display: none;
+      border: 0;
+      background: var(--green);
+      color: white;
+      padding: 8px 13px;
+      border-radius: 8px;
+      font-size: 20px;
+    }
+    .hero {
+      min-height: 610px;
+      display: flex;
+      align-items: center;
+      color: white;
+      background:
+        linear-gradient(90deg,rgba(17,44,30,.78),rgba(17,44,30,.35)),
+        url('https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1800&q=85') center/cover;
+    }
+    .hero-content { max-width: 700px; padding: 90px 0; }
+    .eyebrow { color: #e4c98f; font-weight: 600; }
+    h1 { font-size: clamp(34px,5vw,58px); line-height: 1.5; margin: 12px 0; }
+    .hero p { font-size: 18px; max-width: 650px; color: #f5f5ee; }
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      border-radius: 30px;
+      background: var(--gold);
+      color: #202c23;
+      font-weight: 700;
+      margin: 12px 5px 0 0;
+      transition: .2s;
+    }
+    .btn:hover { transform: translateY(-3px); }
+    .btn-outline {
+      background: transparent;
+      color: white;
+      border: 1px solid white;
+    }
+    section { padding: 78px 0; }
+    .section-title { text-align: center; margin-bottom: 38px; }
+    .section-title h2 { color: var(--green); font-size: 30px; margin: 0 0 8px; }
+    .section-title p { color: var(--muted); margin: 0 auto; max-width: 700px; }
+    .intro { text-align: center; max-width: 850px; margin: auto; font-size: 17px; }
+    .green-section { background: var(--green); color: white; }
+    .green-section .section-title h2 { color: white; }
+    .green-section .section-title p { color: #d7e2d9; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 22px;
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 7px 25px #263b2b0d;
+      transition: .25s;
+    }
+    .card:hover { transform: translateY(-5px); }
+    .card img { width: 100%; height: 205px; object-fit: cover; display: block; }
+    .card-body { padding: 20px; }
+    .card h3 { color: var(--green); margin: 0 0 8px; font-size: 19px; }
+    .card p { color: var(--muted); margin: 0; font-size: 14px; }
+    .icon {
+      width: 48px; height: 48px;
+      display: grid; place-items: center;
+      border-radius: 14px;
+      background: #e9efe9;
+      font-size: 24px;
+      margin-bottom: 12px;
+    }
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 18px;
+    }
+    .feature {
+      padding: 23px;
+      border: 1px solid #ffffff35;
+      border-radius: 15px;
+      background: #ffffff0b;
+    }
+    .feature h3 { margin: 5px 0; color: #f1d8a5; }
+    .feature p { color: #e0e9e1; font-size: 14px; margin: 0; }
+    .quote {
+      background: #e9eee5;
+      padding: 48px 25px;
+      text-align: center;
+      color: var(--green);
+      font-size: 23px;
+      font-weight: 600;
+    }
+    .article-tag {
+      color: #a17d3d;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .article-link {
+      display: inline-block;
+      color: var(--green2);
+      font-weight: 700;
+      margin-top: 12px;
+      font-size: 14px;
+    }
+    .contact {
+      background: #e9eee5;
+    }
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px;
+      align-items: start;
+    }
+    .contact-box {
+      background: white;
+      padding: 28px;
+      border-radius: 16px;
+    }
+    .contact-box p { margin: 10px 0; }
+    .contact-box a { color: var(--green2); overflow-wrap: anywhere; }
+    form input, form textarea {
+      width: 100%;
+      padding: 13px;
+      margin: 8px 0;
+      border: 1px solid #d8ded7;
+      border-radius: 9px;
+      font-family: inherit;
+      font-size: 14px;
+      background: #fff;
+    }
+    form textarea { min-height: 120px; resize: vertical; }
+    form button {
+      border: 0;
+      cursor: pointer;
+      font-size: 15px;
+    }
+    footer {
+      background: #183729;
+      color: #e8eee8;
+      text-align: center;
+      padding: 30px 15px;
+      font-size: 13px;
+    }
+    footer a { color: #e3c88e; }
+    .social { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 15px; }
+    .social a { color: var(--green2); font-weight: 700; }
+    @media(max-width:800px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 76px;
+        right: 0;
+        left: 0;
+        background: white;
+        padding: 20px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+        box-shadow: 0 8px 15px #0001;
+      }
+      .nav-links.open { display: flex; }
+      .menu-btn { display: block; }
+      .grid, .feature-grid { grid-template-columns: repeat(2,1fr); }
+      .contact-grid { grid-template-columns: 1fr; }
+      .hero { min-height: 550px; }
+    }
+    @media(max-width:550px) {
+      .grid, .feature-grid { grid-template-columns: 1fr; }
+      section { padding: 55px 0; }
+      .hero p { font-size: 16px; }
+      .section-title h2 { font-size: 25px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a class="logo" href="#home">SECOND CHAPTER <span>50 PLUS</span></a>
+      <button class="menu-btn" onclick="toggleMenu()" aria-label="باز کردن منو">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about" onclick="closeMenu()">درباره ما</a>
+        <a href="#village" onclick="closeMenu()">دهکده ما</a>
+        <a href="#life" onclick="closeMenu()">سبک زندگی</a>
+        <a href="#health" onclick="closeMenu()">سلامت و نشاط</a>
+        <a href="#learning" onclick="closeMenu()">یادگیری</a>
+        <a href="#magazine" onclick="closeMenu()">دانش روز</a>
+        <a href="#contact" onclick="closeMenu()">ارتباط با ما</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <div class="eyebrow">SECOND CHAPTER 50 PLUS</div>
+        <h1>فصل دوم زندگی؛<br>با آزادی، دوستی و معنا</h1>
+        <p>
+          جایی برای ساختن تجربه‌ای تازه از زندگی؛
+          خانه‌های مستقل در دل طبیعت، همراه با دوستی،
+          یادگیری، سلامتی و فرصت‌های تازه.
+        </p>
+        <a class="btn" href="#about">با ایده ما آشنا شوید</a>
+        <a class="btn btn-outline" href="#contact">همراه ما شوید</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-title">
+        <h2>درباره Second Chapter 50 Plus</h2>
+        <p>زندگی مستقل، در کنار یکدیگر؛ بدون از دست دادن آزادی فردی</p>
+      </div>
+      <div class="intro">
+        <p>
+          ما به آینده‌ای فکر می‌کنیم که در آن هیچ‌کس مجبور نباشد
+          میان استقلال و همراهی یکی را انتخاب کند.
+          Second Chapter 50 Plus ایده شکل‌گیری یک جامعه مسکونی
+          دوستانه برای افراد بالای ۵۰ سال است؛ جایی با خانه‌های
+          خصوصی، فضاهای سبز و امکانات مشترک که هر فرد بتواند
+          با حفظ استقلال و حریم شخصی خود، زندگی فعال و دلخواهش
+          را ادامه دهد.
+        </p>
+        <p>
+          اینجا قرار نیست کسی از زندگی کناره‌گیری کند؛
+          قرار است فصل تازه‌ای از زندگی را با تجربه، دوستی،
+          آرامش و فرصت‌های جدید آغاز کند.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="village" class="green-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>دهکده‌ای برای زندگی، نه فقط سکونت</h2>
+        <p>محیطی سبز و امن برای ارتباط انسانی، استقلال و تجربه‌های تازه</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="خانه مستقل در فضای سبز">
+          <div class="card-body">
+            <h3>خانه‌های مستقل</h3>
+            <p>خانه‌های خصوصی و مناسب زندگی راحت، با حفظ حریم شخصی و آزادی انتخاب.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt="باغ و طبیعت">
+          <div class="card-body">
+            <h3>طبیعت و فضای سبز</h3>
+            <p>باغ، درختان، مسیرهای پیاده‌روی و فضاهایی برای آرامش و لذت بردن از طبیعت.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=80" alt="جمع دوستان">
+          <div class="card-body">
+            <h3>جامعه‌ای دوستانه</h3>
+            <p>فرصتی برای دوستی، معاشرت، حمایت متقابل و ساختن خاطرات مشترک.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="life">
+    <div class="container">
+      <div class="section-title">
+        <h2>زندگی با انتخاب‌های آزادانه</h2>
+        <p>هرکس سبک زندگی خودش را دارد؛ امکانات مشترک برای راحتی بیشتر هستند، نه اجبار.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80" alt="آشپزخانه">
+          <div class="card-body">
+            <h3>آشپزی یا غذای آماده</h3>
+            <p>امکان آشپزی در خانه شخصی یا استفاده اختیاری از غذای رستوران و فضای غذاخوری مشترک.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80" alt="فروشگاه مواد غذایی">
+          <div class="card-body">
+            <h3>فروشگاه و خدمات روزانه</h3>
+            <p>دسترسی آسان به مایحتاج و خدمات ضروری در داخل مجموعه.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=900&q=80" alt="سفر دوستان">
+          <div class="card-body">
+            <h3>سفر و تجربه‌های مشترک</h3>
+            <p>برنامه‌ریزی سفرهای گروهی، گردش‌های طبیعت‌گردی و فعالیت‌های فرهنگی.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="green-section" id="health">
+    <div class="container">
+      <div class="section-title">
+        <h2>سلامت، نشاط و احساس امنیت</h2>
+        <p>مراقبت از جسم و روان، بخشی از کیفیت زندگی است.</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="icon">🩺</div>
+          <h3>پشتیبانی سلامت</h3>
+          <p>دسترسی به خدمات و مشاوره سلامت و راهنمایی برای مراقبت‌های موردنیاز.</p>
+        </div>
+        <div class="feature">
+          <div class="icon">🚶</div>
+          <h3>ورزش و تحرک</h3>
+          <p>پیاده‌روی، تمرین‌های تعادلی، ورزش‌های گروهی و فعالیت متناسب با توان افراد.</p>
+        </div>
+        <div class="feature">
+          <div class="icon">🧘</div>
+          <h3>آرامش روان</h3>
+          <p>برنامه‌های خودشناسی، ارتباط سالم، آرام‌سازی و فعالیت‌های جمعی نشاط‌آور.</p>
+        </div>
+        <div class="feature">
+          <div class="icon">🤝</div>
+          <h3>حمایت متقابل</h3>
+          <p>توجه و همراهی همسایه‌ها و ایجاد شبکه‌ای انسانی برای روزهای آسان و دشوار.</p>
+        </div>
+        <div class="feature">
+          <div class="icon">🌱</div>
+          <h3>باغبانی و طبیعت</h3>
+          <p>کاشت گیاه، پرورش درختان و مشارکت در فعالیت‌های کشاورزی و محیط‌زیستی.</p>
+        </div>
+        <div class="feature">
+          <div class="icon">🎨</div>
+          <h3>فرهنگ و سرگرمی</h3>
+          <p>دورهمی، موسیقی، هنر، کتاب‌خوانی، جشن‌ها و برنامه‌های دوستانه.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="learning">
+    <div class="container">
+      <div class="section-title">
+        <h2>یادگیری و انتقال تجربه؛ در تمام عمر</h2>
+        <p>هر فرد می‌تواند هم یاد بگیرد و هم دانسته‌هایش را به دیگران منتقل کند.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=80" alt="هوش مصنوعی">
+          <div class="card-body">
+            <h3>هوش مصنوعی و فناوری</h3>
+            <p>آموزش ساده و کاربردی ابزارهای هوش مصنوعی، اینترنت و مهارت‌های دیجیتال.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=900&q=80" alt="باغبانی">
+          <div class="card-body">
+            <h3>کشاورزی و باغبانی</h3>
+            <p>یادگیری کاشت و پرورش گیاهان، تولید محصولات سالم و تبادل تجربه.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=80" alt="کار گروهی">
+          <div class="card-body">
+            <h3>انتقال مهارت‌ها</h3>
+            <p>فرصتی برای آموزش هنر، حرفه، تجربه‌های شغلی و مهارت‌های زندگی به نسل‌های دیگر.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="quote">
+    «سن، پایان فرصت‌ها نیست؛ آغاز فصلی تازه برای زندگی است.»
+  </div>
+
+  <section id="magazine">
+    <div class="container">
+      <div class="section-title">
+        <h2>دانش روز | هر روز یک قدم تازه</h2>
+        <p>مطالب آموزشی ساده، کاربردی و قابل اعتماد برای زندگی بهتر و مستقل‌تر</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=900&q=80" alt="سلامت و آرامش">
+          <div class="card-body">
+            <span class="article-tag">سلامت و تندرستی</span>
+            <h3>چرا پیاده‌روی روزانه اهمیت دارد؟</h3>
+            <p>پیاده‌روی منظم می‌تواند به سلامت قلب، تحرک مفاصل، خلق‌وخو و کیفیت خواب کمک کند. بهتر است فعالیت را متناسب با توان جسمی و با افزایش تدریجی آغاز کنیم.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="یادگیری فناوری">
+          <div class="card-body">
+            <span class="article-tag">فناوری و یادگیری</span>
+            <h3>چطور از هوش مصنوعی کمک بگیریم؟</h3>
+            <p>می‌توان از ابزارهای هوش مصنوعی برای یادگیری زبان، برنامه‌ریزی سفر، نوشتن متن و پاسخ به پرسش‌ها استفاده کرد؛ البته اطلاعات مهم را باید بررسی کنیم.</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=900&q=80" alt="روابط اجتماعی">
+          <div class="card-body">
+            <span class="article-tag">روان‌شناسی و روابط</span>
+            <h3>دوستی و ارتباط اجتماعی چه فایده‌ای دارد؟</h3>
+            <p>ارتباط با دیگران می‌تواند احساس تعلق و حمایت را تقویت کند. حتی یک گفت‌وگوی کوتاه و منظم می‌تواند فرصتی برای ارتباط و نشاط باشد.</p>
+          </div>
+        </article>
+      </div>
+      <p style="text-align:center;color:#68746c;margin-top:25px;font-size:13px">
+        مطالب این بخش نمونه اولیه هستند و برای انتشار مطالب پزشکی و تخصصی باید از منابع معتبر و به‌روز استفاده شود.
+      </p>
+    </div>
+  </section>
+
+  <section class="green-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>جامعه‌ای با ارتباطات فراتر از مرزها</h2>
+        <p>تجربه زندگی در کنار انسان‌هایی با فرهنگ‌ها و مهارت‌های متفاوت</p>
+      </div>
+      <div class="intro">
+        <p>
+          در چشم‌انداز ما، مهمانان، داوطلبان و افراد علاقه‌مند از
+          کشورهای مختلف نیز می‌توانند برای دوره‌های کوتاه‌مدت
+          به این مجموعه بیایند، تجربه و مهارت‌های خود را به اشتراک
+          بگذارند و از فرهنگ یکدیگر بیاموزند.
+          هدف، ساختن فضایی زنده، انسانی و چندفرهنگی است.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>به ما بپیوندید</h2>
+        <p>برای همکاری، سرمایه‌گذاری، ارائه پیشنهاد یا همراهی با این ایده با ما در ارتباط باشید.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-box">
+          <h3 style="color:#234b3b">راه‌های ارتباطی</h3>
+          <p>📧 ایمیل:
+            <a href="mailto:secondchapter50pluse@gmail.com">secondchapter50pluse@gmail.com</a>
+          </p>
+          <p>✈️ تلگرام:
+            <a href="https://t.me/NUJsIb9JvNIyNmI0" target="_blank" rel="noopener">کانال تلگرام ما</a>
+          </p>
+          <p>📷 اینستاگرام:
+            <a href="https://www.instagram.com/secondchapter.50/" target="_blank" rel="noopener">secondchapter.50</a>
+          </p>
+          <div class="social">
+            <a href="https://t.me/NUJsIb9JvNIyNmI0" target="_blank" rel="noopener">تلگرام</a>
+            <a href="https://www.instagram.com/secondchapter.50/" target="_blank" rel="noopener">اینستاگرام</a>
+            <a href="mailto:secondchapter50pluse@gmail.com">ایمیل</a>
+          </div>
+        </div>
+        <div class="contact-box">
+          <h3 style="color:#234b3b">ارسال پیام</h3>
+          <form onsubmit="sendEmail(event)">
+            <input id="name" type="text" placeholder="نام شما" required>
+            <input id="email" type="email" placeholder="ایمیل شما" required>
+            <textarea id="message" placeholder="پیام شما..." required></textarea>
+            <button class="btn" type="submit">ارسال پیام</button>
+          </form>
+          <p style="font-size:12px;color:#68746c">با زدن دکمه ارسال، برنامه ایمیل گوشی یا رایانه شما باز می‌شود.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="logo" style="color:white;margin-bottom:12px">SECOND CHAPTER <span>50 PLUS</span></div>
+  <p>فصل دوم زندگی؛ فرصتی برای استقلال، دوستی و تجربه‌های تازه</p>
+  <p>© 2026 Second Chapter 50 Plus | تمامی حقوق محفوظ است.</p>
+  <p><a href="#home">بازگشت به بالای صفحه ↑</a></p>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('open');
+  }
+  function closeMenu() {
+    document.getElementById('navLinks').classList.remove('open');
+  }
+  function sendEmail(event) {
+    event.preventDefault();
+    const name = document.getElementById('name').value;
+    const email = document.getElementById('email').value;
+    const message = document.getElementById('message').value;
+    const subject = encodeURIComponent('پیام از وب‌سایت Second Chapter 50 Plus');
+    const body = encodeURIComponent(
+      'نام: ' + name + '\nایمیل: ' + email + '\n\nپیام:\n' + message
+    );
+    window.location.href =
+      'mailto:secondchapter50pluse@gmail.com?subject=' + subject + '&body=' + body;
+  }
+</script>
+
+</body>
+</html>
