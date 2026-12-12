@@ -105,7 +105,8 @@ footer .logo{color:white;margin-bottom:12px}
 <a href="#learning" data-i="nav5">یادگیری</a>
 <a href="#magazine" data-i="nav6">دانش روز</a>
 <a href="#contact" data-i="nav7">ارتباط با ما</a>
-<a href="#partners" data-i="nav8">مشارکت و سرمایه‌گذاری</a>
+<a href="#residents" data-i="nav9">زندگی در مجتمع</a>
+ <a href="#partners" data-i="nav8">مشارکت و سرمایه‌گذاری</a>
 </div>
 <div class="nav-actions">
 <button class="lang-btn" id="languageToggle" onclick="toggleLanguage()">EN</button>
@@ -263,7 +264,57 @@ footer .logo{color:white;margin-bottom:12px}
 </div>
 </section>
 
+
  
+<section id="residents" class="green-section">
+  <div class="container">
+    <div class="section-title">
+      <h2 data-i="residentTitle">شاید خانه بعدی تو اینجا باشد!</h2>
+      <p data-i="residentSub">تصور کن در خانه مستقل خودت، میان باغ و درختان زندگی می‌کنی؛ با دوستان تازه، تجربه‌های تازه و آزادی برای انتخاب سبک زندگی دلخواهت.</p>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <div class="card-body">
+          <div class="icon">🏡</div>
+          <h3 data-i="resident1Title">خانه مستقل، زندگی مستقل</h3>
+          <p data-i="resident1Text">خانه‌ای برای خودت، با حریم خصوصی، آرامش و امکان پذیرایی از خانواده و دوستان.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-body">
+          <div class="icon">🌿</div>
+          <h3 data-i="resident2Title">طبیعت و نشاط روزانه</h3>
+          <p data-i="resident2Text">باغبانی، پیاده‌روی، ورزش، کاشت گل و لذت بردن از فضای سبز و هوای آزاد.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-body">
+          <div class="icon">❤️</div>
+          <h3 data-i="resident3Title">دوستی و همراهی</h3>
+          <p data-i="resident3Text">آشنایی با آدم‌های تازه، دورهمی، سفرهای گروهی و داشتن همراهانی برای لحظه‌های خوب زندگی.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-body">
+          <div class="icon">✨</div>
+          <h3 data-i="resident4Title">یادگیری و تجربه‌های تازه</h3>
+          <p data-i="resident4Text">یاد گرفتن مهارت‌های جدید، آموزش تجربه‌هایت به دیگران و دنبال کردن علاقه‌هایی که فرصتشان را نداشتی.</p>
+        </div>
+      </article>
+    </div>
+
+    <div style="text-align:center;margin-top:35px">
+      <h3 data-i="residentCallTitle">فصل دوم زندگی را با انتخاب خودت آغاز کن.</h3>
+      <p data-i="residentCallText">اگر دوست داری درباره این مجموعه بیشتر بدانی یا علاقه‌مندی خودت را برای زندگی در آن اعلام کنی، با ما در ارتباط باش.</p>
+      <a class="btn" href="#contact" data-i="residentButton">اعلام علاقه‌مندی برای سکونت</a>
+    </div>
+  </div>
+</section>
+
 <section id="partners" class="green-section">
 <div class="container">
   <div class="section-title">
@@ -372,7 +423,7 @@ footer .logo{color:white;margin-bottom:12px}
 <script>
 const translations = {
 en: {
-nav1:"About Us",nav2:"Our Village",nav3:"Lifestyle",nav4:"Health & Wellbeing",nav5:"Learning",nav6:"Daily Knowledge",nav7:"Contact",nav8:"Partnership & Investment",
+nav1:"About Us",nav2:"Our Village",nav3:"Lifestyle",nav4:"Health & Wellbeing",nav5:"Learning",nav6:"Daily Knowledge",nav7:"Contact",nav8:"Partnership & Investment",nav9:"Living in Our Community",
  heroTitle:"Your Second Chapter;<br>With Freedom, Friendship and Purpose",
 heroText:"A place to create a new life experience: independent homes surrounded by nature, friendship, learning, wellbeing and new opportunities.",
 heroBtn1:"Discover Our Vision",heroBtn2:"Join Us",
@@ -423,13 +474,28 @@ partnerCallTitle:"Let's Turn This Vision into Reality",
 partnerCallText:"Contact us to introduce yourself and discuss possible collaboration.",
 partnerButton:"Discuss Partnership",
 
+ 
+residentTitle:"Perhaps Your Next Home Is Here!",
+residentSub:"Imagine living in your own independent home, surrounded by gardens and trees, with new friends, new experiences and the freedom to choose your lifestyle.",
+resident1Title:"Your Own Home, Your Own Life",
+resident1Text:"A home of your own, with privacy, peace and the freedom to welcome family and friends.",
+resident2Title:"Nature and Daily Vitality",
+resident2Text:"Gardening, walking, exercise, planting flowers and enjoying green spaces and fresh air.",
+resident3Title:"Friendship and Companionship",
+resident3Text:"Meeting new people, sharing good times, travelling together and finding companions for life's special moments.",
+resident4Title:"Learning and New Experiences",
+resident4Text:"Discovering new skills, sharing your knowledge with others and pursuing interests you never had time for.",
+residentCallTitle:"Begin Your Second Chapter on Your Own Terms.",
+residentCallText:"If you would like to learn more about this community or express your interest in living here, get in touch with us.",
+residentButton:"Express Interest in Living Here",
+
  worldTitle:"A Community Beyond Borders",worldSub:"Living alongside people with different cultures and skills",
 worldText:"Our vision also welcomes guests, volunteers and interested people from different countries for short stays. They can share their experience and skills while learning from other cultures. Our goal is to create a vibrant, humane and multicultural environment.",
 contactTitle:"Be Part of Our Journey",contactSub:"Contact us about collaboration, investment, suggestions or supporting this vision.",
 contactWays:"Contact Information",telegramLabel:"Our Telegram Channel",sendTitle:"Send a Message",name:"Your name",email:"Your email",message:"Your message...",sendBtn:"Send Message",emailNote:"Clicking send will open the email application on your device.",footerLine:"Your second chapter: a chance for independence, friendship and new experiences.",rights:"All rights reserved.",backTop:"Back to top ↑"
 },
  fa: {
-nav1:"درباره ما",nav2:"دهکده ما",nav3:"سبک زندگی",nav4:"سلامت و نشاط",nav5:"یادگیری",nav6:"دانش روز",nav7:"ارتباط با ما",nav8:"مشارکت و سرمایه‌گذاری",
+nav1:"درباره ما",nav2:"دهکده ما",nav3:"سبک زندگی",nav4:"سلامت و نشاط",nav5:"یادگیری",nav6:"دانش روز",nav7:"ارتباط با ما",nav8:"مشارکت و سرمایه‌گذاری",nav9:"زندگی در مجتمع",
 heroTitle:"فصل دوم زندگی؛<br>با آزادی، دوستی و معنا",
 heroText:"جایی برای ساختن تجربه‌ای تازه از زندگی؛ خانه‌های مستقل در دل طبیعت، همراه با دوستی، یادگیری، سلامتی و فرصت‌های تازه.",
 heroBtn1:"با ایده ما آشنا شوید",heroBtn2:"همراه ما شوید",
@@ -479,6 +545,20 @@ partner6Text:"اگر تجربه، ایده یا مهارتی دارید که م�
 partnerCallTitle:"بیایید این رؤیا را به واقعیت تبدیل کنیم.",
 partnerCallText:"برای معرفی خود و پیشنهاد همکاری با ما در ارتباط باشید.",
 partnerButton:"گفت‌وگو درباره همکاری",
+
+residentTitle:"شاید خانه بعدی تو اینجا باشد!",
+residentSub:"تصور کن در خانه مستقل خودت، میان باغ و درختان زندگی می‌کنی؛ با دوستان تازه، تجربه‌های تازه و آزادی برای انتخاب سبک زندگی دلخواهت.",
+resident1Title:"خانه مستقل، زندگی مستقل",
+resident1Text:"خانه‌ای برای خودت، با حریم خصوصی، آرامش و امکان پذیرایی از خانواده و دوستان.",
+resident2Title:"طبیعت و نشاط روزانه",
+resident2Text:"باغبانی، پیاده‌روی، ورزش، کاشت گل و لذت بردن از فضای سبز و هوای آزاد.",
+resident3Title:"دوستی و همراهی",
+resident3Text:"آشنایی با آدم‌های تازه، دورهمی، سفرهای گروهی و داشتن همراهانی برای لحظه‌های خوب زندگی.",
+resident4Title:"یادگیری و تجربه‌های تازه",
+resident4Text:"یاد گرفتن مهارت‌های جدید، آموزش تجربه‌هایت به دیگران و دنبال کردن علاقه‌هایی که فرصتشان را نداشتی.",
+residentCallTitle:"فصل دوم زندگی را با انتخاب خودت آغاز کن.",
+residentCallText:"اگر دوست داری درباره این مجموعه بیشتر بدانی یا علاقه‌مندی خودت را برای زندگی در آن اعلام کنی، با ما در ارتباط باش.",
+residentButton:"اعلام علاقه‌مندی برای سکونت",
 worldTitle:"جامعه‌ای با ارتباطات فراتر از مرزها",worldSub:"تجربه زندگی در کنار انسان‌هایی با فرهنگ‌ها و مهارت‌های متفاوت",
 worldText:"در چشم‌انداز ما، مهمانان، داوطلبان و افراد علاقه‌مند از کشورهای مختلف نیز می‌توانند برای دوره‌های کوتاه‌مدت به این مجموعه بیایند، تجربه و مهارت‌های خود را به اشتراک بگذارند و از فرهنگ یکدیگر بیاموزند. هدف، ساختن فضایی زنده، انسانی و چندفرهنگی است.",
 contactTitle:"به ما بپیوندید",contactSub:"برای همکاری، سرمایه‌گذاری، ارائه پیشنهاد یا همراهی با این ایده با ما در ارتباط باشید.",
