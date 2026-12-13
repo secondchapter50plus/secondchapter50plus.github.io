@@ -90,6 +90,58 @@ footer .logo{color:white;margin-bottom:12px}
  .section-title h2{font-size:25px}
  .logo{font-size:14px}
 }
+/* Second Chapter Hero Typography */
+
+.hero .hero-content {
+  max-width: 720px;
+  width: 100%;
+  text-align: right;
+}
+
+.hero .eyebrow {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  color: #e7d6a5;
+}
+
+.hero h1 {
+  font-size: clamp(32px, 5vw, 52px);
+  font-weight: 900;
+  line-height: 1.8;
+  color: #ffffff;
+  margin-bottom: 24px;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.25);
+}
+
+.hero p {
+  font-size: 19px;
+  line-height: 2.2;
+  color: #ffffff;
+  margin-bottom: 28px;
+  max-width: 680px;
+}
+
+.hero .btn {
+  margin: 8px 0 8px 10px;
+}
+
+@media (max-width: 768px) {
+  .hero .hero-content {
+    max-width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+    line-height: 1.9;
+  }
+
+  .hero p {
+    font-size: 16px;
+    line-height: 2.1;
+  }
+}
 </style>
 </head>
 <body>
@@ -122,8 +174,16 @@ footer .logo{color:white;margin-bottom:12px}
 <div class="container">
 <div class="hero-content">
 <div class="eyebrow">SECOND CHAPTER 50 PLUS</div>
-<h1 data-i="heroTitle">فصل دوم زندگی؛<br>با آزادی، دوستی و معنا</h1>
-<p data-i="heroText">جایی برای ساختن تجربه‌ای تازه از زندگی؛ خانه‌های مستقل در دل طبیعت، همراه با دوستی، یادگیری، سلامتی و فرصت‌های تازه.</p>
+
+<h1 data-i="heroTitle">
+فصل دوم زندگی؛
+<br>
+جایی برای دوباره زندگی کردن!
+</h1>
+
+<p data-i="heroText">
+۵۰ سالگی پایان هیچ راهی نیست؛ آغاز فصلی تازه است برای آزادی بیشتر، دوستی‌های تازه، تجربه‌های هیجان‌انگیز و لذت بردن از زندگی.
+</p>
 <a class="btn" href="#about" data-i="heroBtn1">با ایده ما آشنا شوید</a>
 <a class="btn btn-outline" href="#contact" data-i="heroBtn2">همراه ما شوید</a>
 </div>
@@ -425,9 +485,9 @@ footer .logo{color:white;margin-bottom:12px}
 const translations = {
 en: {
 nav1:"About Us",nav2:"Our Village",nav3:"Lifestyle",nav4:"Health & Wellbeing",nav5:"Learning",nav6:"Daily Knowledge",nav7:"Contact",nav8:"Partnership & Investment",nav9:"Living in Our Community",
- heroTitle:"Your Second Chapter;<br>With Freedom, Friendship and Purpose",
-heroText:"A place to create a new life experience: independent homes surrounded by nature, friendship, learning, wellbeing and new opportunities.",
-heroBtn1:"Discover Our Vision",heroBtn2:"Join Us",
+heroTitle: "Your Second Chapter:<br>A Place to Live Life Anew!",
+heroText: "Turning 50 is not an ending. It is the beginning of a new chapter filled with freedom, new friendships, exciting experiences and the joy of living.",
+ heroBtn1:"Discover Our Vision",heroBtn2:"Join Us",
 aboutTitle:"About Second Chapter 50 Plus",aboutSub:"Independent living, together — without giving up personal freedom",
 aboutText1:"We imagine a future where no one has to choose between independence and companionship. Second Chapter 50 Plus is a vision for a friendly residential community for people over 50, with private homes, green spaces and shared facilities. Everyone can enjoy an active life while preserving their independence and privacy.",
 aboutText2:"This is not about stepping away from life. It is about beginning a new chapter filled with experience, friendship, peace and fresh opportunities.",
@@ -497,8 +557,8 @@ contactWays:"Contact Information",telegramLabel:"Our Telegram Channel",sendTitle
 },
  fa: {
 nav1:"درباره ما",nav2:"دهکده ما",nav3:"سبک زندگی",nav4:"سلامت و نشاط",nav5:"یادگیری",nav6:"دانش روز",nav7:"ارتباط با ما",nav8:"مشارکت و سرمایه‌گذاری",nav9:"زندگی در مجتمع",
-heroTitle:"فصل دوم زندگی؛<br>با آزادی، دوستی و معنا",
-heroText:"جایی برای ساختن تجربه‌ای تازه از زندگی؛ خانه‌های مستقل در دل طبیعت، همراه با دوستی، یادگیری، سلامتی و فرصت‌های تازه.",
+heroTitle: "فصل دوم زندگی؛<br>جایی برای دوباره زندگی کردن!",
+heroText: "۵۰ سالگی پایان هیچ راهی نیست؛ آغاز فصلی تازه است برای آزادی بیشتر، دوستی‌های تازه، تجربه‌های هیجان‌انگیز و لذت بردن از زندگی.",
 heroBtn1:"با ایده ما آشنا شوید",heroBtn2:"همراه ما شوید",
 aboutTitle:"درباره Second Chapter 50 Plus",aboutSub:"زندگی مستقل، در کنار یکدیگر؛ بدون از دست دادن آزادی فردی",
 aboutText1:"ما به آینده‌ای فکر می‌کنیم که در آن هیچ‌کس مجبور نباشد میان استقلال و همراهی یکی را انتخاب کند. Second Chapter 50 Plus ایده شکل‌گیری یک جامعه مسکونی دوستانه برای افراد بالای ۵۰ سال است؛ جایی با خانه‌های خصوصی، فضاهای سبز و امکانات مشترک که هر فرد بتواند با حفظ استقلال و حریم شخصی خود، زندگی فعال و دلخواهش را ادامه دهد.",
