@@ -31,7 +31,57 @@ nav{min-height:76px;display:flex;align-items:center;justify-content:space-betwee
 .menu-btn{display:none;font-size:19px}
 .hero{min-height:610px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(17,44,30,.55),rgba(17,44,30,.15)),url('village-hero-small.jpg') center/cover}
 .hero-content{max-width:720px;padding:90px 0}
-.eyebrow{color:#e4c98f;font-weight:700;letter-spacing:1px}
+.hero-intro {
+  background: #f7f6f0;
+  color: #234b3b;
+  padding: 45px 20px 55px;
+  text-align: center;
+}
+
+.hero-intro .hero-content {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.hero-intro .eyebrow {
+  color: #b49a61;
+}
+
+.hero-intro h1 {
+  color: #234b3b;
+  font-size: 34px;
+  line-height: 1.8;
+}
+
+.hero-intro p {
+  color: #40594c;
+  font-size: 18px;
+  line-height: 2.2;
+}
+
+.hero-intro .hero-tagline {
+  margin-top: 20px;
+}
+
+.hero-intro .btn {
+  margin: 12px 8px;
+}
+
+@media (max-width: 768px) {
+  .hero-intro {
+    padding: 30px 18px 40px;
+  }
+
+  .hero-intro h1 {
+    font-size: 25px;
+  }
+
+  .hero-intro p {
+    font-size: 16px;
+  }
+}
+ .eyebrow{color:#e4c98f;font-weight:700;letter-spacing:1px}
 h1{font-size:clamp(34px,5vw,58px);line-height:1.45;margin:12px 0}
 .hero p{font-size:18px;max-width:650px;color:#f5f5ee}
 .btn{display:inline-block;padding:12px 25px;border-radius:30px;background:var(--gold);color:#202c23;font-weight:700;margin:12px 5px 0 0;border:0}
