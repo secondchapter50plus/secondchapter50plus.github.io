@@ -219,6 +219,171 @@ footer .logo{color:white;margin-bottom:12px}
     line-height: 2.1;
   }
 }
+
+/* Independent Homes Modal */
+.homes-modal {
+  width: min(920px, 94%);
+  max-width: 920px;
+  max-height: 90vh;
+  padding: 0;
+  border: none;
+  border-radius: 22px;
+  background: #f8f7f1;
+  color: #294536;
+  box-shadow: 0 20px 70px rgba(0,0,0,.3);
+  overflow: auto;
+}
+
+.homes-modal::backdrop {
+  background: rgba(15, 35, 25, .72);
+  backdrop-filter: blur(5px);
+}
+
+.homes-modal-content {
+  position: relative;
+  padding: 35px;
+}
+
+.homes-modal-close {
+  position: sticky;
+  top: 0;
+  float: right;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 50%;
+  background: #234b3b;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.homes-modal h2 {
+  color: #234b3b;
+  text-align: center;
+  font-size: 27px;
+  margin: 15px 0;
+}
+
+.homes-modal-intro {
+  text-align: center;
+  line-height: 2;
+  color: #617468;
+  margin-bottom: 28px;
+}
+
+.homes-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.homes-info-card {
+  background: white;
+  border: 1px solid #e6e8df;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 14px rgba(0,0,0,.04);
+}
+
+.homes-info-card h3 {
+  color: #315b43;
+  font-size: 17px;
+  margin-top: 0;
+  line-height: 1.8;
+}
+
+.homes-info-card p,
+.homes-type p {
+  color: #58675d;
+  line-height: 2;
+  font-size: 14px;
+}
+
+.homes-types {
+  background: #eaf0e8;
+  border-radius: 18px;
+  padding: 24px;
+  margin-top: 25px;
+}
+
+.homes-types h3 {
+  color: #234b3b;
+  text-align: center;
+  margin-top: 0;
+}
+
+.homes-type {
+  background: rgba(255,255,255,.8);
+  padding: 13px 17px;
+  border-radius: 12px;
+  margin-top: 12px;
+}
+
+.homes-type h4 {
+  color: #315b43;
+  margin: 0 0 7px;
+}
+
+.homes-type p {
+  margin-bottom: 0;
+}
+
+.homes-modal-ending {
+  text-align: center;
+  color: #315b43;
+  font-weight: bold;
+  line-height: 2.2;
+  margin: 25px 0;
+}
+
+.homes-modal-bottom-close {
+  display: block;
+  margin: 20px auto 0;
+  padding: 12px 35px;
+  border: none;
+  border-radius: 30px;
+  background: #234b3b;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.homes-modal-close:hover,
+.homes-modal-bottom-close:hover {
+  background: #c5a66b;
+  color: #233b2e;
+}
+
+@media (max-width: 650px) {
+  .homes-modal {
+    width: 96%;
+    max-height: 92vh;
+    border-radius: 16px;
+  }
+
+  .homes-modal-content {
+    padding: 18px;
+  }
+
+  .homes-modal h2 {
+    font-size: 21px;
+  }
+
+  .homes-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .homes-info-card {
+    padding: 16px;
+  }
+
+  .homes-types {
+    padding: 16px;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -311,7 +476,7 @@ footer .logo{color:white;margin-bottom:12px}
 </div>
 </article>
 
-<article class="card">
+<article class="card" onclick="document.getElementById('independentHomesModal').showModal()" style="cursor:pointer;">
 <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt="دهکده سرسبز و طبیعت روستایی با مسیرهای پیاده‌روی">
 <div class="card-body">
 <h3 data-i="v2t">زندگی در طبیعت؛ باغ و فضای روستایی</h3>
@@ -331,6 +496,103 @@ footer .logo{color:white;margin-bottom:12px}
 </section>
 
 
+<dialog id="independentHomesModal" class="homes-modal">
+  <div class="homes-modal-content">
+
+    <button class="homes-modal-close"
+      onclick="document.getElementById('independentHomesModal').close()"
+      aria-label="بستن پنجره">×</button>
+
+    <h2>خانه‌ای برای زندگی؛ به سبک دلخواه شما</h2>
+    <p class="homes-modal-intro">
+      خانه فقط یک ساختمان نیست؛ جایی است برای آرامش، استقلال،
+      دوستی، تجربه‌های تازه و ساختن خاطراتی که دوست داریم.
+    </p>
+
+    <div class="homes-info-grid">
+
+      <div class="homes-info-card">
+        <h3>🌳 از هیاهوی شهر به آرامش طبیعت</h3>
+        <p>صبح را بدون بوق و ترافیک آغاز کنید؛ با آواز پرندگان،
+        نسیم دل‌انگیز، صدای رودخانه و چشم‌انداز درختان و باغ‌های سرسبز.
+        خانه‌ای زیبا و راحت در دل طبیعت، با آسایش زندگی مدرن.</p>
+      </div>
+
+      <div class="homes-info-card">
+        <h3>✈️ سفر کن؛ خیالت از خانه راحت باشد!</h3>
+        <p>سفر و گردش نباید با نگرانی از خالی ماندن خانه همراه باشد.
+        در طرح فصل دوم زندگی، پیش‌بینی خدمات مراقبت و امنیت خانه‌ها
+        در زمان سفر ساکنان، برای آسودگی خاطر بیشتر در نظر گرفته شده است.</p>
+      </div>
+
+      <div class="homes-info-card">
+        <h3>🏡 خانه‌ای بساز که آینده هم از آن بهره‌مند شود</h3>
+        <p>فرصتی برای ساختن خانه و فضایی که امروز محل زندگی و شادی شما
+        باشد و در آینده نیز بتواند میزبان نسل‌های بعد و خاطرات تازه باشد؛
+        میراثی زنده در دل طبیعت.</p>
+      </div>
+
+      <div class="homes-info-card">
+        <h3>💚 استقلال همراه با حمایت و احترام</h3>
+        <p>اگر روزی به همراهی و حمایت بیشتری نیاز داشتید،
+        قرار نیست استقلال و اختیار زندگی‌تان را از دست بدهید.
+        هدف این طرح، پیش‌بینی خدمات متناسب با نیازهای ساکنان،
+        با حفظ حریم خصوصی، شأن و انتخاب فردی آن‌هاست.</p>
+      </div>
+
+      <div class="homes-info-card">
+        <h3>🤝 تنها زندگی نکن؛ اما آزادی‌ات را حفظ کن</h3>
+        <p>اگر از تنهایی لذت نمی‌برید، می‌توانید با یک دوست،
+        هم‌خانه یا در یک خانه گروهی زندگی کنید؛ در کنار دیگران باشید
+        و همچنان فضای خصوصی و استقلال خودتان را داشته باشید.</p>
+      </div>
+
+      <div class="homes-info-card">
+        <h3>🌸 خانه‌ای متناسب با رؤیاها و سلیقه شما</h3>
+        <p>خانه‌ای کوچک و دنج یا فضایی بزرگ‌تر با تراس،
+        حیاط و باغچه؛ با سبک معماری و متراژی متناسب با سلیقه و نیاز شما.
+        قرار نیست همه در یک شکل واحد زندگی کنند.</p>
+      </div>
+
+    </div>
+
+    <div class="homes-types">
+      <h3>سه شیوه زندگی؛ انتخاب با شماست</h3>
+
+      <div class="homes-type">
+        <h4>خانه مستقل برای یک نفر یا یک زوج</h4>
+        <p>خانه‌های یک یا دوخوابه با آشپزخانه، نشیمن و امکان داشتن
+        تراس، حیاط یا باغچه اختصاصی.</p>
+      </div>
+
+      <div class="homes-type">
+        <h4>خانه اشتراکی برای دو دوست یا هم‌خانه</h4>
+        <p>اتاق‌های خصوصی برای حفظ حریم شخصی، همراه با آشپزخانه،
+        نشیمن و فضاهای مشترک برای زندگی و معاشرت.</p>
+      </div>
+
+      <div class="homes-type">
+        <h4>خانه گروهی</h4>
+        <p>چند اتاق مستقل در کنار فضاهای مشترک؛ برای کسانی که
+        همراهی و زندگی جمعی را دوست دارند.</p>
+      </div>
+    </div>
+
+    <p class="homes-modal-ending">
+      در فصل دوم زندگی، قرار نیست یک شکل واحد از زندگی را به همه
+      پیشنهاد کنیم. قرار است امکان انتخاب فراهم باشد؛ چون هرکس
+      حق دارد خانه و سبک زندگی دلخواه خودش را داشته باشد.
+    </p>
+
+    <button class="homes-modal-bottom-close"
+      onclick="document.getElementById('independentHomesModal').close()">
+      بستن پنجره
+    </button>
+
+  </div>
+</dialog>
+
+ 
 
 <section id="dream-homes" class="dream-homes-section">
 <div class="container">
