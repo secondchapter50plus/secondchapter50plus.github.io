@@ -898,8 +898,12 @@ decoding="async">
 <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=900&q=80" alt="Social connections">
 <div class="card-body"><span class="article-tag" data-i="tag3">روان‌شناسی و روابط</span><h3 data-i="m3t">دوستی و ارتباط اجتماعی چه فایده‌ای دارد؟</h3><p data-i="m3p">ارتباط با دیگران می‌تواند احساس تعلق و حمایت را تقویت کند. حتی یک گفت‌وگوی کوتاه و منظم می‌تواند فرصتی برای ارتباط و نشاط باشد.</p></div>
 </article>
+<a class="card" id="magArticleLink" href="/magazine/life-after-50-new-chapter/">
+<img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=80" alt="دوستان در حال لذت بردن از زندگی و تجربه‌های تازه">
+<div class="card-body"><span class="article-tag" data-i="magArticleTag">زندگی پس از ۵۰ سالگی</span><h3 data-i="magArticleTitle">چگونه بعد از ۵۰ سالگی فصل تازه‌ای از زندگی آغاز کنیم؟</h3><p data-i="magArticleText">راهنمایی کاربردی برای دوستی، سلامت، سفر، یادگیری و ساختن روزهایی تازه و مستقل.</p></div>
+</a>
 </div>
-<p style="text-align:center;color:#68746c;margin-top:25px;font-size:13px" data-i="magNote">مطالب این بخش نمونه اولیه هستند و برای انتشار مطالب پزشکی و تخصصی باید از منابع معتبر و به‌روز استفاده شود.</p>
+<p style="text-align:center;color:#68746c;margin-top:25px;font-size:13px" data-i="magNote">برای مطالعه مقاله‌های کامل و راهنماهای کاربردی، عنوان هر مطلب را انتخاب کنید.</p>
 </div>
 </section>
 
@@ -1124,7 +1128,8 @@ magTitle:"Daily Knowledge | One New Step Every Day",magSub:"Simple, practical an
 tag1:"Health and Wellbeing",m1t:"Why Is Daily Walking Important?",m1p:"Regular walking can support heart health, joint mobility, mood and sleep quality. Start at a comfortable level and increase activity gradually.",
 tag2:"Technology and Learning",m2t:"How Can We Use Artificial Intelligence?",m2p:"AI tools can help with language learning, travel planning, writing and answering questions. Important information should always be checked.",
 tag3:"Psychology and Relationships",m3t:"Why Do Friendship and Social Connections Matter?",m3p:"Connecting with others can strengthen belonging and support. Even a short, regular conversation can create an opportunity for connection and joy.",
-magNote:"These are sample articles. Medical and specialist content should be published using reliable, up-to-date sources.",
+magNote:"Select an article to read the full guide and practical ideas.",
+magArticleTag:"Life after 50",magArticleTitle:"Life After 50: How to Begin a New Chapter",magArticleText:"A practical guide to friendship, health, travel, learning and building a more independent life.",
 
 partnerTitle:"Become a Partner in Building the Second Chapter",
 partnerSub:"A great idea becomes reality through people who believe in a better future.",
@@ -1198,7 +1203,8 @@ magTitle:"دانش روز | هر روز یک قدم تازه",magSub:"مطالب
 tag1:"سلامت و تندرستی",m1t:"چرا پیاده‌روی روزانه اهمیت دارد؟",m1p:"پیاده‌روی منظم می‌تواند به سلامت قلب، تحرک مفاصل، خلق‌وخو و کیفیت خواب کمک کند. بهتر است فعالیت را متناسب با توان جسمی و با افزایش تدریجی آغاز کنیم.",
 tag2:"فناوری و یادگیری",m2t:"چطور از هوش مصنوعی کمک بگیریم؟",m2p:"می‌توان از ابزارهای هوش مصنوعی برای یادگیری زبان، برنامه‌ریزی سفر، نوشتن متن و پاسخ به پرسش‌ها استفاده کرد؛ البته اطلاعات مهم را باید بررسی کنیم.",
 tag3:"روان‌شناسی و روابط",m3t:"دوستی و ارتباط اجتماعی چه فایده‌ای دارد؟",m3p:"ارتباط با دیگران می‌تواند احساس تعلق و حمایت را تقویت کند. حتی یک گفت‌وگوی کوتاه و منظم می‌تواند فرصتی برای ارتباط و نشاط باشد.",
-magNote:"مطالب این بخش نمونه اولیه هستند و برای انتشار مطالب پزشکی و تخصصی باید از منابع معتبر و به‌روز استفاده شود.",
+magNote:"برای مطالعه مقاله‌های کامل و راهنماهای کاربردی، عنوان هر مطلب را انتخاب کنید.",
+magArticleTag:"زندگی پس از ۵۰ سالگی",magArticleTitle:"چگونه بعد از ۵۰ سالگی فصل تازه‌ای از زندگی آغاز کنیم؟",magArticleText:"راهنمایی کاربردی برای دوستی، سلامت، سفر، یادگیری و ساختن روزهایی تازه و مستقل.",
 
 partnerTitle:"در ساختن فصل دوم زندگی شریک شوید",
 partnerSub:"یک ایده بزرگ با همراهی انسان‌هایی ساخته می‌شود که به آینده‌ای بهتر باور دارند.",
@@ -1255,6 +1261,8 @@ function applyLanguage(lang){
   const key = el.getAttribute("data-placeholder");
   el.placeholder = translations[lang][key] || "";
  });
+ const magazineArticleLink = document.getElementById("magArticleLink");
+ if(magazineArticleLink) magazineArticleLink.href = isEnglish ? "/en/magazine/life-after-50-new-chapter/" : "/magazine/life-after-50-new-chapter/";
  document.title = isEnglish ? "Second Chapter 50 Plus | A New Chapter of Life" : "Second Chapter 50 Plus | فصل دوم زندگی";
  localStorage.setItem("sc50-language",lang);
  closeMenu();
