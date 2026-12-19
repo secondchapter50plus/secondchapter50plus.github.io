@@ -485,7 +485,7 @@ footer .logo{color:white;margin-bottom:12px}
 </article>
 
 
-<article class="card">
+<article class="card" onclick="document.getElementById('friendlyCommunityModal').showModal()" style="cursor:pointer;">
 <img src="https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=900&q=80" alt="دوستان و جمعی صمیمی در جامعه زندگی مستقل">
 <div class="card-body">
 <h3 data-i="v3t">جامعه‌ای دوستانه برای زندگی و تجربه‌های تازه</h3>
@@ -495,6 +495,57 @@ footer .logo{color:white;margin-bottom:12px}
 </div>
 </div>
 </section>
+
+
+<dialog id="friendlyCommunityModal" class="homes-modal">
+  <div class="homes-modal-content">
+    <button class="homes-modal-close"
+      onclick="document.getElementById('friendlyCommunityModal').close()"
+      aria-label="بستن پنجره">×</button>
+
+    <h2>جامعه‌ای دوستانه؛ زندگی در کنار آدم‌هایی که دوستشان داریم</h2>
+    <p class="homes-modal-intro">
+      استقلال و حریم شخصی در کنار دوستی، شادی و همراهی معنا پیدا می‌کند.
+      در فصل دوم زندگی، فرصت داریم رابطه‌های تازه بسازیم و در لحظه‌های خوب و دشوار کنار یکدیگر باشیم.
+    </p>
+
+    <div class="homes-info-grid">
+      <div class="homes-info-card">
+        <h3>💚 دوستی‌های تازه و صمیمی</h3>
+        <p>آشنایی با آدم‌هایی تازه، پیدا کردن دوستان هم‌فکر و ساختن رابطه‌هایی گرم و ماندگار؛ بدون اجبار، با احترام به انتخاب و فضای شخصی هر فرد.</p>
+      </div>
+      <div class="homes-info-card">
+        <h3>🎉 دورهمی‌ها و جشن‌های دوستانه</h3>
+        <p>تولدها، جشن‌ها، شب‌های خاطره‌انگیز، موسیقی، بازی و دورهمی‌های شاد؛ لحظه‌هایی که در کنار دوستان زیباتر می‌شوند.</p>
+      </div>
+      <div class="homes-info-card">
+        <h3>🧳 سفر و گردش‌های گروهی</h3>
+        <p>سفرهای کوتاه و بلند، طبیعت‌گردی، بازدید از شهرها و کشورهای مختلف و کشف تجربه‌های تازه در کنار دوستان.</p>
+      </div>
+      <div class="homes-info-card">
+        <h3>🎨 باشگاه علاقه‌مندی‌ها و سرگرمی‌ها</h3>
+        <p>کتاب‌خوانی، بازی‌های گروهی، فیلم و موسیقی، هنر، گفت‌وگو و تشکیل گروه‌هایی بر اساس علایق مشترک؛ فرصتی برای یادگیری و لذت بردن در کنار هم.</p>
+      </div>
+      <div class="homes-info-card">
+        <h3>🤝 همراهی در روزهای خوب و سخت</h3>
+        <p>کنار هم بودن هنگام شادی و دشواری، توجه به حال یکدیگر و کمک و حمایت دوستانه در زمان نیاز؛ تا هیچ‌کس احساس تنهایی نکند.</p>
+      </div>
+      <div class="homes-info-card">
+        <h3>🌍 ارتباط با جهان و فرهنگ‌های تازه</h3>
+        <p>میزبانی از مهمانان و داوطلبان کشورهای مختلف، آشنایی با فرهنگ‌ها و زبان‌های تازه و شکل‌گیری دوستی‌هایی فراتر از مرزها.</p>
+      </div>
+      <div class="homes-info-card">
+        <h3>🩺 همراهی در روزهای سخت و بیماری</h3>
+        <p>در زمان بیماری، ضعف جسمی یا روزهای دشوار، هیچ‌کس تنها نمی‌ماند. دوستان و همراهان با توجه و همدلی کنار یکدیگر هستند؛ از سر زدن و پیگیری حال هم تا همراهی برای مراجعه به پزشک و دریافت خدمات درمانی.</p>
+      </div>
+    </div>
+
+    <button class="homes-modal-bottom-close"
+      onclick="document.getElementById('friendlyCommunityModal').close()">
+      بستن پنجره
+    </button>
+  </div>
+</dialog>
 
 
 <dialog id="independentHomesModal" class="homes-modal">
