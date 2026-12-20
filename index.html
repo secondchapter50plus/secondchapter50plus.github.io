@@ -72,6 +72,7 @@ nav{min-height:76px;display:flex;align-items:center;justify-content:space-betwee
 .nav-actions{display:flex;align-items:center;gap:10px;position:relative;z-index:40}
 .lang-btn,.menu-btn{border:1px solid var(--green);background:white;color:var(--green);border-radius:25px;padding:7px 13px;font-weight:700}
 .menu-btn{display:none;font-size:19px}
+#mobileMenuToggle{display:none}
 .hero{width:100%;height:auto;min-height:0;aspect-ratio:3/2;display:block;color:white;background-color:#234b3b;background-image:linear-gradient(90deg,rgba(17,44,30,.12),rgba(17,44,30,.04)),url('village-hero-small.jpg');background-size:100% 100%;background-position:center;background-repeat:no-repeat}
 .hero-content{max-width:720px;padding:90px 0}
 .hero-intro {
@@ -202,6 +203,7 @@ footer .logo{color:white;margin-bottom:12px}
  nav{min-height:64px}
  .nav-actions{z-index:100;flex-shrink:0}
  .nav-links{display:none;position:absolute;top:calc(100% + 6px);right:0;left:0;z-index:99;background:#fff;padding:10px 18px;flex-direction:column;align-items:stretch;gap:0;max-height:70vh;overflow-y:auto;border:1px solid #e6e8df;border-radius:16px;box-shadow:0 12px 30px rgba(24,55,41,.16);pointer-events:none}
+ #mobileMenuToggle:checked ~ .nav-links{display:flex;pointer-events:auto}
  .nav-links.open{display:flex;pointer-events:auto}
  .nav-links a{display:block;width:100%;padding:12px 5px;border-bottom:1px solid #edf0e9;font-size:15px;line-height:1.8;text-align:right}
  .nav-links a:last-child{border-bottom:0}
@@ -460,6 +462,7 @@ footer .logo{color:white;margin-bottom:12px}
 <div class="container">
 <nav>
 <a class="logo" href="#home">SECOND CHAPTER <span>50 PLUS</span></a>
+<input type="checkbox" id="mobileMenuToggle" aria-label="باز کردن منو">
 <div class="nav-links" id="navLinks">
 <a href="#about" data-i="nav1">درباره ما</a>
 <a href="#village" data-i="nav2">دهکده ما</a>
@@ -475,7 +478,7 @@ footer .logo{color:white;margin-bottom:12px}
 </div>
 <div class="nav-actions">
 <button type="button" class="lang-btn" id="languageToggle" onclick="window.toggleLanguage();return false;">EN</button>
-<button type="button" class="menu-btn" id="menuToggle" onclick="window.toggleMenu();return false;" aria-label="باز کردن منو" aria-expanded="false">☰</button>
+<label class="menu-btn" for="mobileMenuToggle" aria-label="باز کردن منو">☰</label>
 </div>
 </nav>
 </div>
@@ -1552,8 +1555,9 @@ try {
 }
 
 function applyLanguage(lang){
- currentLanguage = lang;
- const isEnglish = lang === "en";
+ if(lang !== "en") return;
+ currentLanguage = "en";
+ const isEnglish = true;
  document.documentElement.lang = lang;
  document.documentElement.dir = isEnglish ? "ltr" : "rtl";
  document.body.classList.toggle("en",isEnglish);
@@ -1561,11 +1565,11 @@ function applyLanguage(lang){
  if(languageButton) languageButton.textContent = isEnglish ? "فارسی" : "EN";
  document.querySelectorAll("[data-i]").forEach(el=>{
   const key = el.getAttribute("data-i");
-  if(translations[lang][key] !== undefined) el.innerHTML = translations[lang][key];
+  if(translations.en[key] !== undefined) el.innerHTML = translations.en[key];
  });
  document.querySelectorAll("[data-placeholder]").forEach(el=>{
   const key = el.getAttribute("data-placeholder");
-  el.placeholder = translations[lang][key] || "";
+  el.placeholder = translations.en[key] || "";
  });
  const magazineArticleLink = document.getElementById("magArticleLink");
  if(magazineArticleLink) magazineArticleLink.href = isEnglish ? "/en/magazine/life-after-50-new-chapter/" : "/magazine/life-after-50-new-chapter/";
@@ -1575,16 +1579,12 @@ function applyLanguage(lang){
 }
 
 window.toggleLanguage = function(){
- const nextLanguage = currentLanguage === "fa" ? "en" : "fa";
- applyLanguage(nextLanguage);
-};
-window.toggleMenu = function(){
- const menu = document.getElementById("navLinks");
- const button = document.getElementById("menuToggle");
- if(!menu) return;
- const isOpen = !menu.classList.contains("open");
- menu.classList.toggle("open", isOpen);
- if(button) button.setAttribute("aria-expanded", isOpen ? "true" : "false");
+ if(currentLanguage === "en"){
+  try { localStorage.removeItem("sc50-language"); } catch(error) {}
+  window.location.reload();
+  return;
+ }
+ applyLanguage("en");
 };
 function closeMenu(){
  const menu = document.getElementById("navLinks");
@@ -1601,7 +1601,7 @@ function sendEmail(event){
  const body = encodeURIComponent("Name: "+name+"\nEmail: "+email+"\n\nMessage:\n"+message);
  window.location.href = "mailto:secondchapter50plus@gmail.com?subject="+subject+"&body="+body;
 }
-applyLanguage(currentLanguage);
+if(currentLanguage === "en") applyLanguage("en");
 </script>
 </body>
 </html>
