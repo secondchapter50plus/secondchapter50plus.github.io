@@ -72,7 +72,7 @@ nav{min-height:76px;display:flex;align-items:center;justify-content:space-betwee
 .nav-actions{display:flex;align-items:center;gap:10px;position:relative;z-index:40}
 .lang-btn,.menu-btn{border:1px solid var(--green);background:white;color:var(--green);border-radius:25px;padding:7px 13px;font-weight:700}
 .menu-btn{display:none;font-size:19px}
-.hero{min-height:610px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(17,44,30,.55),rgba(17,44,30,.15)),url('village-hero-small.jpg') center/cover}
+.hero{width:100%;height:auto;min-height:0;aspect-ratio:3/2;display:block;color:white;background-color:#234b3b;background-image:linear-gradient(90deg,rgba(17,44,30,.12),rgba(17,44,30,.04)),url('village-hero-small.jpg');background-size:100% 100%;background-position:center;background-repeat:no-repeat}
 .hero-content{max-width:720px;padding:90px 0}
 .hero-intro {
   background: #f7f6f0;
@@ -199,15 +199,18 @@ footer .logo{color:white;margin-bottom:12px}
 [dir="ltr"] .btn{margin:12px 0 0 5px}
 [dir="ltr"] .social{justify-content:flex-start}
 @media(max-width:850px){
- .nav-links{display:none;position:absolute;top:calc(100% + 7px);right:0;left:0;z-index:30;background:#fff;padding:10px 18px;flex-direction:column;align-items:stretch;gap:0;max-height:70vh;overflow-y:auto;border:1px solid #e6e8df;border-radius:16px;box-shadow:0 12px 30px rgba(24,55,41,.16)}
- .nav-links.open{display:flex}
+ nav{min-height:64px}
+ .nav-actions{z-index:100;flex-shrink:0}
+ .nav-links{display:none;position:absolute;top:calc(100% + 6px);right:0;left:0;z-index:99;background:#fff;padding:10px 18px;flex-direction:column;align-items:stretch;gap:0;max-height:70vh;overflow-y:auto;border:1px solid #e6e8df;border-radius:16px;box-shadow:0 12px 30px rgba(24,55,41,.16);pointer-events:none}
+ .nav-links.open{display:flex;pointer-events:auto}
  .nav-links a{display:block;width:100%;padding:12px 5px;border-bottom:1px solid #edf0e9;font-size:15px;line-height:1.8;text-align:right}
  .nav-links a:last-child{border-bottom:0}
  [dir="ltr"] .nav-links a{text-align:left}
- .menu-btn{display:block;min-width:42px;min-height:42px}
+ .menu-btn{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;position:relative;z-index:101;cursor:pointer;touch-action:manipulation}
+ .lang-btn{position:relative;z-index:101;min-height:42px;cursor:pointer;touch-action:manipulation}
  .grid,.feature-grid{grid-template-columns:repeat(2,1fr)}
  .contact-grid{grid-template-columns:1fr}
- .hero{min-height:550px}
+ .hero{aspect-ratio:3/2;min-height:0;height:auto;background-size:100% 100%;background-position:center top}
 }
 @media(max-width:550px){
  .grid,.feature-grid{grid-template-columns:1fr}
@@ -265,10 +268,10 @@ footer .logo{color:white;margin-bottom:12px}
 
 @media (max-width: 768px) {
   .hero {
-    background-size: cover, cover;
-    background-position: center center, center center;
+    background-size: 100% 100%;
+    background-position: center top;
     background-repeat: no-repeat;
-    background-color: transparent;
+    background-color: #234b3b;
   }
  .hero .hero-content {
     max-width: 100%;
@@ -471,16 +474,14 @@ footer .logo{color:white;margin-bottom:12px}
 <a href="#contact" data-i="nav7">ارتباط با ما</a>
 </div>
 <div class="nav-actions">
-<button type="button" class="lang-btn" id="languageToggle" onclick="toggleLanguage();return false;">EN</button>
-<button type="button" class="menu-btn" id="menuToggle" onclick="toggleMenu();return false;" aria-label="باز کردن منو" aria-expanded="false">☰</button>
+<button type="button" class="lang-btn" id="languageToggle" onclick="window.toggleLanguage();return false;">EN</button>
+<button type="button" class="menu-btn" id="menuToggle" onclick="window.toggleMenu();return false;" aria-label="باز کردن منو" aria-expanded="false">☰</button>
 </div>
 </nav>
 </div>
 </header>
 
 <main>
-</section>
-
 <section class="hero" id="home">
   <div class="container">
   </div>
@@ -1542,7 +1543,13 @@ modalClose:"بستن پنجره"
 }
 };
 
-let currentLanguage = localStorage.getItem("sc50-language") || "fa";
+let currentLanguage = "fa";
+try {
+ const savedLanguage = localStorage.getItem("sc50-language");
+ if(savedLanguage === "en" || savedLanguage === "fa") currentLanguage = savedLanguage;
+} catch(error) {
+ currentLanguage = "fa";
+}
 
 function applyLanguage(lang){
  currentLanguage = lang;
@@ -1550,7 +1557,8 @@ function applyLanguage(lang){
  document.documentElement.lang = lang;
  document.documentElement.dir = isEnglish ? "ltr" : "rtl";
  document.body.classList.toggle("en",isEnglish);
- document.getElementById("languageToggle").textContent = isEnglish ? "فارسی" : "EN";
+ const languageButton = document.getElementById("languageToggle");
+ if(languageButton) languageButton.textContent = isEnglish ? "فارسی" : "EN";
  document.querySelectorAll("[data-i]").forEach(el=>{
   const key = el.getAttribute("data-i");
   if(translations[lang][key] !== undefined) el.innerHTML = translations[lang][key];
@@ -1562,19 +1570,22 @@ function applyLanguage(lang){
  const magazineArticleLink = document.getElementById("magArticleLink");
  if(magazineArticleLink) magazineArticleLink.href = isEnglish ? "/en/magazine/life-after-50-new-chapter/" : "/magazine/life-after-50-new-chapter/";
  document.title = isEnglish ? "Parisa Ebrahimi | Second Chapter 50 Plus" : "پریسا ابراهیمی | فصل دوم زندگی و زندگی مستقل بعد از ۵۰ سالگی";
- localStorage.setItem("sc50-language",lang);
+ try { localStorage.setItem("sc50-language",lang); } catch(error) {}
  closeMenu();
 }
 
-function toggleLanguage(){
- applyLanguage(currentLanguage === "fa" ? "en" : "fa");
-}
-function toggleMenu(){
+window.toggleLanguage = function(){
+ const nextLanguage = currentLanguage === "fa" ? "en" : "fa";
+ applyLanguage(nextLanguage);
+};
+window.toggleMenu = function(){
  const menu = document.getElementById("navLinks");
  const button = document.getElementById("menuToggle");
- const isOpen = menu.classList.toggle("open");
- if(button) button.setAttribute("aria-expanded", String(isOpen));
-}
+ if(!menu) return;
+ const isOpen = !menu.classList.contains("open");
+ menu.classList.toggle("open", isOpen);
+ if(button) button.setAttribute("aria-expanded", isOpen ? "true" : "false");
+};
 function closeMenu(){
  const menu = document.getElementById("navLinks");
  const button = document.getElementById("menuToggle");
