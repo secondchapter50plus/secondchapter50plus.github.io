@@ -69,7 +69,7 @@ nav{min-height:76px;display:flex;align-items:center;justify-content:space-betwee
 .logo span{color:var(--gold)}
 .nav-links{display:flex;gap:19px;align-items:center;font-size:13px;flex-wrap:wrap}
 .nav-links a:hover{color:var(--gold)}
-.nav-actions{display:flex;align-items:center;gap:10px}
+.nav-actions{display:flex;align-items:center;gap:10px;position:relative;z-index:40}
 .lang-btn,.menu-btn{border:1px solid var(--green);background:white;color:var(--green);border-radius:25px;padding:7px 13px;font-weight:700}
 .menu-btn{display:none;font-size:19px}
 .hero{min-height:610px;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(17,44,30,.55),rgba(17,44,30,.15)),url('village-hero-small.jpg') center/cover}
@@ -265,10 +265,10 @@ footer .logo{color:white;margin-bottom:12px}
 
 @media (max-width: 768px) {
   .hero {
-    background-size: 100% 100%, 100% auto;
-    background-position: center, top center;
+    background-size: cover, cover;
+    background-position: center center, center center;
     background-repeat: no-repeat;
-    background-color: #234b3b;
+    background-color: transparent;
   }
  .hero .hero-content {
     max-width: 100%;
@@ -471,8 +471,8 @@ footer .logo{color:white;margin-bottom:12px}
 <a href="#contact" data-i="nav7">ارتباط با ما</a>
 </div>
 <div class="nav-actions">
-<button class="lang-btn" id="languageToggle" onclick="toggleLanguage()">EN</button>
-<button class="menu-btn" onclick="toggleMenu()" aria-label="Menu">☰</button>
+<button type="button" class="lang-btn" id="languageToggle" onclick="toggleLanguage();return false;">EN</button>
+<button type="button" class="menu-btn" id="menuToggle" onclick="toggleMenu();return false;" aria-label="باز کردن منو" aria-expanded="false">☰</button>
 </div>
 </nav>
 </div>
@@ -1570,10 +1570,16 @@ function toggleLanguage(){
  applyLanguage(currentLanguage === "fa" ? "en" : "fa");
 }
 function toggleMenu(){
- document.getElementById("navLinks").classList.toggle("open");
+ const menu = document.getElementById("navLinks");
+ const button = document.getElementById("menuToggle");
+ const isOpen = menu.classList.toggle("open");
+ if(button) button.setAttribute("aria-expanded", String(isOpen));
 }
 function closeMenu(){
- document.getElementById("navLinks").classList.remove("open");
+ const menu = document.getElementById("navLinks");
+ const button = document.getElementById("menuToggle");
+ if(menu) menu.classList.remove("open");
+ if(button) button.setAttribute("aria-expanded", "false");
 }
 function sendEmail(event){
  event.preventDefault();
