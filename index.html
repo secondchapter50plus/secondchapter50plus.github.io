@@ -118,6 +118,17 @@ section{padding:78px 0}
 .feature p{color:#e0e9e1;font-size:14px;margin:0}
 .icon{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:#e9efe9;font-size:24px;margin-bottom:12px}
 .quote{background:#e9eee5;padding:48px 25px;text-align:center;color:var(--green);font-size:23px;font-weight:600}
+.future-choice-section{padding:68px 0;background:#f7f5ed}
+.future-choice-card{max-width:900px;margin:0 auto;padding:42px 52px;background:#fff;border:1px solid #e8e0cf;border-radius:22px;box-shadow:0 12px 35px rgba(35,75,59,.07);text-align:center}
+.future-choice-slogan{margin:0 auto 18px;color:#a9874d;font-family:'Vazirmatn',serif;font-size:clamp(21px,3vw,29px);font-weight:800;line-height:2}
+.future-choice-divider{width:76px;height:2px;margin:0 auto 25px;background:var(--gold)}
+.future-choice-card h2{margin:0 0 20px;color:var(--green);font-size:clamp(23px,3vw,30px);line-height:1.8}
+.future-choice-card>p:not(.future-choice-slogan):not(.future-choice-ending):not(.future-choice-brand){max-width:780px;margin:13px auto;color:#56665b;font-size:16px;line-height:2.25}
+.future-choice-ending{margin:26px auto 8px;color:var(--green);font-size:18px;font-weight:800;line-height:2.1}
+.future-choice-brand{margin:8px auto 0;color:#a9874d;font-size:19px;font-weight:800;line-height:2}
+[dir="ltr"] .future-choice-card{direction:ltr}
+[dir="ltr"] .future-choice-slogan{font-family:'DM Sans',sans-serif}
+@media(max-width:600px){.future-choice-section{padding:42px 0}.future-choice-card{padding:28px 20px;border-radius:16px}.future-choice-card>p:not(.future-choice-slogan):not(.future-choice-ending):not(.future-choice-brand){font-size:15px}.future-choice-ending{font-size:16px}}
 .article-tag{color:#a17d3d;font-size:12px;font-weight:700}
 .contact{background:#e9eee5}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}
@@ -459,6 +470,21 @@ footer .logo{color:white;margin-bottom:12px}
 </div>
 </section>
 
+<section id="future-choice" class="future-choice-section">
+  <div class="container">
+    <div class="future-choice-card">
+      <p class="future-choice-slogan" data-i="futureSlogan">جایی که با انتخاب خودمان زندگی می‌کنیم، نه با تصمیم دیگران.</p>
+      <div class="future-choice-divider" aria-hidden="true"></div>
+      <h2 data-i="futureTitle">چرا انتخاب فردایمان را به دیگران واگذار کنیم؟</h2>
+      <p data-i="futureText1">شاید روزی با گذر زمان، بیماری یا تغییر شرایط زندگی، فرزندان و عزیزانمان فرصت یا توان مراقبت از ما را نداشته باشند؛ شاید هم اصلاً همسر یا فرزندی نداشته باشیم که در کنارمان باشد.</p>
+      <p data-i="futureText2">پس چرا پیش از آنکه انتخاب‌هایمان محدود شود، خودمان برای آینده تصمیم نگیریم؟</p>
+      <p data-i="futureText3">بیایید جایی را انتخاب کنیم که در آن، نه‌تنها در روزهای سخت تنها نباشیم، بلکه در تمام روزهای زندگی، شادی، دوستی، امنیت، استقلال و همراهی را تجربه کنیم.</p>
+      <p data-i="futureText4">جایی که با انتخاب خودمان در کنار دوستانی زندگی کنیم که می‌توانند خانواده دوم ما باشند؛ جایی برای ساختن خاطرات تازه و لذت بردن از تک‌تک روزهای زندگی.</p>
+      <p class="future-choice-ending" data-i="futureEnding">منتظر نمانیم تا مجبور به انتخاب شویم؛ امروز برای فردایمان انتخاب کنیم.</p>
+      <p class="future-choice-brand" data-i="futureBrand">فصل دوم زندگی؛ جایی برای دوباره زندگی کردن!</p>
+    </div>
+  </div>
+</section>
 
 <section id="village" class="green-section">
 <div class="container">
@@ -1113,6 +1139,14 @@ heroText: "Turning 50 is not an ending. It is the beginning of a new chapter of 
 aboutTitle:"Independent Living After 50 | Second Chapter 50 Plus",aboutSub:"Independent living, together — without giving up personal freedom",
 aboutText1:"We imagine a future where no one has to choose between independence and companionship. Second Chapter 50 Plus is a vision for a friendly residential community for people over 50, with private homes, green spaces and shared facilities. Everyone can enjoy an active life while preserving their independence and privacy.",
 aboutText2:"This is not about stepping away from life. It is about beginning a new chapter filled with experience, friendship, peace and fresh opportunities.",
+futureSlogan:"A place where we choose how to live, rather than leaving that decision to others.",
+futureTitle:"Why leave the choices of tomorrow to someone else?",
+futureText1:"As time passes, illness or changing circumstances may mean that our children and loved ones are not able to care for us. Some of us may not have a spouse or children to be by our side.",
+futureText2:"So why not make our own plans while we still have the freedom to choose?",
+futureText3:"Let’s choose a place where we can find friendship, security, independence and companionship—not only in difficult times, but throughout life.",
+futureText4:"A place where we choose to live alongside friends who can become a second family; a place to make new memories and enjoy every day.",
+futureEnding:"Let’s not wait until we have no choice. Let’s choose our tomorrow today.",
+futureBrand:"Second Chapter 50 Plus — A place to live life anew!",
 villageTitle:"Independent Living Village for Adults 50+",villageSub:"A green and welcoming environment for connection, independence and new experiences",
 v1t:"Independent Homes",v1p:"Private, comfortable homes that respect personal space and freedom of choice.",
 v2t:"Nature and Green Spaces",v2p:"Gardens, trees, walking paths and peaceful places to enjoy nature.",
@@ -1266,6 +1300,14 @@ heroBtn1:"با ایده ما آشنا شوید",heroBtn2:"همراه ما شوی
 aboutTitle:"درباره Second Chapter 50 Plus",aboutSub:"زندگی مستقل، در کنار یکدیگر؛ بدون از دست دادن آزادی فردی",
 aboutText1:"ما به آینده‌ای فکر می‌کنیم که در آن هیچ‌کس مجبور نباشد میان استقلال و همراهی یکی را انتخاب کند. Second Chapter 50 Plus ایده شکل‌گیری یک جامعه مسکونی دوستانه برای افراد بالای ۵۰ سال است؛ جایی با خانه‌های خصوصی، فضاهای سبز و امکانات مشترک که هر فرد بتواند با حفظ استقلال و حریم شخصی خود، زندگی فعال و دلخواهش را ادامه دهد.",
 aboutText2:"اینجا قرار نیست کسی از زندگی کناره‌گیری کند؛ قرار است فصل تازه‌ای از زندگی را با تجربه، دوستی، آرامش و فرصت‌های جدید آغاز کند.",
+futureSlogan:"جایی که با انتخاب خودمان زندگی می‌کنیم، نه با تصمیم دیگران.",
+futureTitle:"چرا انتخاب فردایمان را به دیگران واگذار کنیم؟",
+futureText1:"شاید روزی با گذر زمان، بیماری یا تغییر شرایط زندگی، فرزندان و عزیزانمان فرصت یا توان مراقبت از ما را نداشته باشند؛ شاید هم اصلاً همسر یا فرزندی نداشته باشیم که در کنارمان باشد.",
+futureText2:"پس چرا پیش از آنکه انتخاب‌هایمان محدود شود، خودمان برای آینده تصمیم نگیریم؟",
+futureText3:"بیایید جایی را انتخاب کنیم که در آن، نه‌تنها در روزهای سخت تنها نباشیم، بلکه در تمام روزهای زندگی، شادی، دوستی، امنیت، استقلال و همراهی را تجربه کنیم.",
+futureText4:"جایی که با انتخاب خودمان در کنار دوستانی زندگی کنیم که می‌توانند خانواده دوم ما باشند؛ جایی برای ساختن خاطرات تازه و لذت بردن از تک‌تک روزهای زندگی.",
+futureEnding:"منتظر نمانیم تا مجبور به انتخاب شویم؛ امروز برای فردایمان انتخاب کنیم.",
+futureBrand:"فصل دوم زندگی؛ جایی برای دوباره زندگی کردن!",
 villageTitle:"دهکده‌ای برای زندگی، نه فقط سکونت",villageSub:"محیطی سبز و امن برای ارتباط انسانی، استقلال و تجربه‌های تازه",
 v1t:"خانه‌های مستقل",v1p:"خانه‌های خصوصی و مناسب زندگی راحت، با حفظ حریم شخصی و آزادی انتخاب.",
 v2t:"طبیعت و فضای سبز",v2p:"باغ، درختان، مسیرهای پیاده‌روی و فضاهایی برای آرامش و لذت بردن از طبیعت.",
