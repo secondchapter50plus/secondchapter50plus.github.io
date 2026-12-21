@@ -1591,9 +1591,9 @@ window.toggleLanguage = function(){
 };
 function closeMenu(){
  const menu = document.getElementById("navLinks");
- const button = document.getElementById("menuToggle");
+ const toggle = document.getElementById("mobileMenuToggle");
  if(menu) menu.classList.remove("open");
- if(button) button.setAttribute("aria-expanded", "false");
+ if(toggle) toggle.checked = false;
 }
 function sendEmail(event){
  event.preventDefault();
