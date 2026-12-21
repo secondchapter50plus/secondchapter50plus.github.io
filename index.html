@@ -459,6 +459,17 @@ footer .logo{color:white;margin-bottom:12px}
   }
 }
 
+
+/* Unified Life & Experiences navigation hub */
+.life-experiences-hub{padding:64px 0;background:#f7f5ed}
+.life-experiences-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin:0 auto 38px;max-width:1040px}
+.life-experience-card{display:block;background:#fff;border:1px solid #e5e8df;border-radius:16px;padding:24px 22px;text-align:center;box-shadow:0 7px 25px #263b2b0d;transition:.2s}
+.life-experience-card:hover{transform:translateY(-4px);border-color:#c5a66b}
+.life-experience-card>span{font-size:32px}
+.life-experience-card h3{color:#234b3b;margin:8px 0;font-size:19px}
+.life-experience-card p{color:#68746c;margin:0;font-size:14px}
+.life-experiences-hub>section{padding-top:48px;padding-bottom:48px}
+@media(max-width:700px){.life-experiences-overview{grid-template-columns:1fr;gap:12px}.life-experience-card{padding:18px}}
 </style>
 </head>
 <body>
@@ -472,10 +483,8 @@ footer .logo{color:white;margin-bottom:12px}
 <a href="#about" data-i="nav1">درباره ما</a>
 <a href="#village" data-i="nav2">دهکده ما</a>
 <a href="#dream-homes" data-i="nav10">خانه‌های رؤیایی</a>
-<a href="#residents" data-i="nav9">زندگی در مجتمع</a>
-<a href="#life" data-i="nav3">سبک زندگی</a>
+<a href="#life-experiences">زندگی و تجربه‌ها</a>
 <a href="#health" data-i="nav4">سلامت و نشاط</a>
-<a href="#learning" data-i="nav5">یادگیری</a>
 <a href="/magazine/" data-i="nav6">دانش روز</a>
 <a href="#partners" data-i="nav8">مشارکت و سرمایه‌گذاری</a>
 <a href="#faq" data-i="nav11">سؤالات متداول</a>
@@ -927,6 +936,63 @@ decoding="async">
 </div>
 </section>
  
+<section id="life-experiences" class="life-experiences-hub">
+<div class="container">
+<div class="section-title"><h2>زندگی و تجربه‌ها</h2><p>سه بُعد از یک زندگی پویا و مستقل؛ با حفظ همه جزئیات، تصاویر و امکانات هر بخش.</p></div>
+<div class="life-experiences-overview">
+<a class="life-experience-card" href="#residents"><span aria-hidden="true">🏡</span><h3>زندگی در مجتمع</h3><p>خانه مستقل، دوستی، طبیعت و همراهی در یک جامعه دوستانه.</p></a>
+<a class="life-experience-card" href="#life"><span aria-hidden="true">🌿</span><h3>سبک زندگی</h3><p>انتخاب آزادانه برای خانه، غذا، خدمات روزانه، سفر و فعالیت‌ها.</p></a>
+<a class="life-experience-card" href="#learning"><span aria-hidden="true">📚</span><h3>یادگیری و رشد</h3><p>یادگیری مهارت‌های تازه و به‌اشتراک‌گذاشتن تجربه‌ها در تمام عمر.</p></a>
+</div>
+</div>
+<section id="residents" class="green-section">
+  <div class="container">
+    <div class="section-title">
+      <h2 data-i="residentTitle">شاید خانه بعدی تو اینجا باشد!</h2>
+      <p data-i="residentSub">تصور کن در خانه مستقل خودت، میان باغ و درختان زندگی می‌کنی؛ با دوستان تازه، تجربه‌های تازه و آزادی برای انتخاب سبک زندگی دلخواهت.</p>
+    </div>
+
+    <div class="grid">
+      <article class="card">
+        <div class="card-body">
+          <div class="icon">🏡</div>
+          <h3 data-i="resident1Title">خانه مستقل، زندگی مستقل</h3>
+          <p data-i="resident1Text">خانه‌ای برای خودت، با حریم خصوصی، آرامش و امکان پذیرایی از خانواده و دوستان.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-body">
+          <div class="icon">🌿</div>
+          <h3 data-i="resident2Title">طبیعت و نشاط روزانه</h3>
+          <p data-i="resident2Text">باغبانی، پیاده‌روی، ورزش، کاشت گل و لذت بردن از فضای سبز و هوای آزاد.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-body">
+          <div class="icon">❤️</div>
+          <h3 data-i="resident3Title">دوستی و همراهی</h3>
+          <p data-i="resident3Text">آشنایی با آدم‌های تازه، دورهمی، سفرهای گروهی و داشتن همراهانی برای لحظه‌های خوب زندگی.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-body">
+          <div class="icon">✨</div>
+          <h3 data-i="resident4Title">یادگیری و تجربه‌های تازه</h3>
+          <p data-i="resident4Text">یاد گرفتن مهارت‌های جدید، آموزش تجربه‌هایت به دیگران و دنبال کردن علاقه‌هایی که فرصتشان را نداشتی.</p>
+        </div>
+      </article>
+    </div>
+
+    <div style="text-align:center;margin-top:35px">
+      <h3 data-i="residentCallTitle">فصل دوم زندگی را با انتخاب خودت آغاز کن.</h3>
+      <p data-i="residentCallText">اگر دوست داری درباره این مجموعه بیشتر بدانی یا علاقه‌مندی خودت را برای زندگی در آن اعلام کنی، با ما در ارتباط باش.</p>
+      <a class="btn" href="#contact" data-i="residentButton">اعلام علاقه‌مندی برای سکونت</a>
+    </div>
+  </div>
+</section>
 <section id="life">
 <div class="container">
 <div class="section-title">
@@ -990,6 +1056,8 @@ decoding="async">
 </div>
 </div>
 </section>
+</section>
+
 
 <div class="quote" data-i="quote">«سن، پایان فرصت‌ها نیست؛ آغاز فصلی تازه برای زندگی است.»</div>
 
@@ -1044,55 +1112,6 @@ decoding="async">
 
 
  
-<section id="residents" class="green-section">
-  <div class="container">
-    <div class="section-title">
-      <h2 data-i="residentTitle">شاید خانه بعدی تو اینجا باشد!</h2>
-      <p data-i="residentSub">تصور کن در خانه مستقل خودت، میان باغ و درختان زندگی می‌کنی؛ با دوستان تازه، تجربه‌های تازه و آزادی برای انتخاب سبک زندگی دلخواهت.</p>
-    </div>
-
-    <div class="grid">
-      <article class="card">
-        <div class="card-body">
-          <div class="icon">🏡</div>
-          <h3 data-i="resident1Title">خانه مستقل، زندگی مستقل</h3>
-          <p data-i="resident1Text">خانه‌ای برای خودت، با حریم خصوصی، آرامش و امکان پذیرایی از خانواده و دوستان.</p>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-body">
-          <div class="icon">🌿</div>
-          <h3 data-i="resident2Title">طبیعت و نشاط روزانه</h3>
-          <p data-i="resident2Text">باغبانی، پیاده‌روی، ورزش، کاشت گل و لذت بردن از فضای سبز و هوای آزاد.</p>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-body">
-          <div class="icon">❤️</div>
-          <h3 data-i="resident3Title">دوستی و همراهی</h3>
-          <p data-i="resident3Text">آشنایی با آدم‌های تازه، دورهمی، سفرهای گروهی و داشتن همراهانی برای لحظه‌های خوب زندگی.</p>
-        </div>
-      </article>
-
-      <article class="card">
-        <div class="card-body">
-          <div class="icon">✨</div>
-          <h3 data-i="resident4Title">یادگیری و تجربه‌های تازه</h3>
-          <p data-i="resident4Text">یاد گرفتن مهارت‌های جدید، آموزش تجربه‌هایت به دیگران و دنبال کردن علاقه‌هایی که فرصتشان را نداشتی.</p>
-        </div>
-      </article>
-    </div>
-
-    <div style="text-align:center;margin-top:35px">
-      <h3 data-i="residentCallTitle">فصل دوم زندگی را با انتخاب خودت آغاز کن.</h3>
-      <p data-i="residentCallText">اگر دوست داری درباره این مجموعه بیشتر بدانی یا علاقه‌مندی خودت را برای زندگی در آن اعلام کنی، با ما در ارتباط باش.</p>
-      <a class="btn" href="#contact" data-i="residentButton">اعلام علاقه‌مندی برای سکونت</a>
-    </div>
-  </div>
-</section>
-
 <section id="partners" class="green-section">
 <div class="container">
   <div class="section-title">
