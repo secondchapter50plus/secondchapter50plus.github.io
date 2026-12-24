@@ -1,48 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
-<title id="title">Concept plan for an independent living community</title>
-<desc id="desc">A calm top-down illustration with ten detached homes around a shared community house, orchard, greenhouse, garden beds, walking paths and dashed areas for possible future expansion.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 820" role="img" aria-labelledby="t d">
+<title id="t">Garden community, overhead concept illustration</title><desc id="d">A welcoming overhead illustration of detached homes set among gardens, orchard trees, paths, a shared community house and a greenhouse, with open plots for possible future growth.</desc>
 <defs>
- <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#eff2df"/><stop offset="1" stop-color="#dce9c9"/></linearGradient>
- <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="6" cy="7" r="1.5" fill="#c6d6b3"/><circle cx="22" cy="19" r="1.2" fill="#c6d6b3"/></pattern>
- <g id="tree"><circle r="13" fill="#79a96f"/><circle cx="-6" cy="-4" r="8" fill="#98bd82"/><circle cx="7" cy="3" r="7" fill="#619565"/></g>
- <g id="home"><rect x="-43" y="-25" width="86" height="52" rx="8" fill="#f8f6ec" stroke="#a9b79d" stroke-width="3"/><path d="M-50 -5 L0 -42 L50 -5 L43 5 L0 -27 L-43 5Z" fill="#506b5c" stroke="#425c50" stroke-width="2"/><rect x="-10" y="1" width="20" height="26" rx="2" fill="#b9cbb1"/><rect x="-32" y="4" width="14" height="14" rx="2" fill="#9ebba4"/><rect x="18" y="4" width="14" height="14" rx="2" fill="#9ebba4"/></g>
+ <linearGradient id="meadow" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#edf2dc"/><stop offset="1" stop-color="#c9dfbd"/></linearGradient>
+ <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#758b7c"/><stop offset="1" stop-color="#3e5b4e"/></linearGradient>
+ <pattern id="dots" width="38" height="38" patternUnits="userSpaceOnUse"><circle cx="7" cy="8" r="2" fill="#b5cda6" opacity=".6"/><circle cx="28" cy="27" r="1.7" fill="#b5cda6" opacity=".55"/></pattern>
+ <g id="tree"><ellipse cy="8" rx="19" ry="15" fill="#779e69" opacity=".2"/><circle r="16" fill="#79a96d"/><circle cx="-8" cy="-5" r="10" fill="#9bc184"/><circle cx="8" cy="4" r="9" fill="#5f925f"/><circle cx="1" cy="-8" r="7" fill="#8bb778"/></g>
+ <g id="fruit"><use href="#tree"/><circle cx="-6" cy="-1" r="3.3" fill="#d97857"/><circle cx="7" cy="5" r="3.2" fill="#e2a04e"/></g>
+ <g id="cottage"><rect x="-48" y="-35" width="96" height="70" rx="9" fill="#f8f3e7" stroke="#9eaa8c" stroke-width="4"/><path d="M-55 -7 L0 -51 L55 -7 L48 4 L0 -34 L-48 4Z" fill="url(#roof)" stroke="#425f51" stroke-width="3"/><rect x="-13" y="5" width="26" height="30" rx="3" fill="#b6c8ad"/><rect x="-37" y="7" width="17" height="16" rx="2" fill="#9ab79a"/><rect x="20" y="7" width="17" height="16" rx="2" fill="#9ab79a"/></g>
+ <g id="shrub"><circle r="8" fill="#80aa70"/><circle cx="-5" cy="-3" r="5" fill="#a2c28a"/></g>
 </defs>
-<rect width="1200" height="720" rx="28" fill="url(#ground)"/><rect width="1200" height="720" rx="28" fill="url(#dots)" opacity=".75"/>
-<rect x="35" y="38" width="1130" height="644" rx="12" fill="none" stroke="#829b77" stroke-width="5" stroke-dasharray="14 12"/>
-<!-- future expansion plots -->
-<g fill="#f1f3e5" fill-opacity=".72" stroke="#91a381" stroke-width="3" stroke-dasharray="10 9">
- <rect x="65" y="90" width="170" height="112" rx="22"/><rect x="65" y="225" width="170" height="112" rx="22"/><rect x="65" y="360" width="170" height="112" rx="22"/>
- <rect x="965" y="90" width="170" height="112" rx="22"/><rect x="965" y="225" width="170" height="112" rx="22"/><rect x="965" y="360" width="170" height="112" rx="22"/>
+<rect width="1400" height="820" rx="34" fill="url(#meadow)"/><rect width="1400" height="820" rx="34" fill="url(#dots)"/>
+<rect x="34" y="34" width="1332" height="752" rx="28" fill="none" stroke="#8ba27b" stroke-width="5" stroke-dasharray="15 14"/>
+<!-- future expansion gardens -->
+<g fill="#e8efdc" fill-opacity=".72" stroke="#93aa83" stroke-width="3" stroke-dasharray="12 10">
+ <rect x="66" y="95" width="190" height="150" rx="24"/><rect x="66" y="280" width="190" height="150" rx="24"/><rect x="66" y="465" width="190" height="150" rx="24"/>
+ <rect x="1144" y="95" width="190" height="150" rx="24"/><rect x="1144" y="280" width="190" height="150" rx="24"/><rect x="1144" y="465" width="190" height="150" rx="24"/>
 </g>
-<!-- garden beds -->
-<g fill="#9fbd82" stroke="#779b67" stroke-width="2"><rect x="76" y="72" width="145" height="24" rx="6"/><rect x="76" y="106" width="145" height="24" rx="6"/><rect x="76" y="140" width="145" height="24" rx="6"/></g>
-<!-- orchard -->
-<rect x="280" y="62" width="575" height="112" fill="#d4e4c2" stroke="#b3c9a1" stroke-width="2"/>
-<use href="#tree" x="320" y="91"/><use href="#tree" x="320" y="143"/><use href="#tree" x="408" y="91"/><use href="#tree" x="408" y="143"/><use href="#tree" x="496" y="91"/><use href="#tree" x="496" y="143"/><use href="#tree" x="584" y="91"/><use href="#tree" x="584" y="143"/><use href="#tree" x="672" y="91"/><use href="#tree" x="672" y="143"/><use href="#tree" x="760" y="91"/><use href="#tree" x="760" y="143"/>
-<!-- greenhouse -->
-<rect x="875" y="62" width="128" height="100" rx="14" fill="#c5e0d2" stroke="#77a796" stroke-width="5"/><path d="M939 62 V162 M875 112 H1003" stroke="#80ae9e" stroke-width="3"/>
-<!-- central walking loop -->
-<path d="M260 245 C345 195 850 195 940 245 L940 535 C850 585 345 585 260 535Z" fill="none" stroke="#faf7ed" stroke-width="22"/>
-<path d="M260 245 C345 195 850 195 940 245 L940 535 C850 585 345 585 260 535Z" fill="none" stroke="#c5bda6" stroke-width="3" stroke-dasharray="5 9"/>
-<path d="M600 205 V620 M250 390 H950" fill="none" stroke="#f8f5e9" stroke-width="15"/>
-<!-- home gardens -->
-<g fill="#c9dfb9" stroke="#a5bf95" stroke-width="2">
- <rect x="275" y="205" width="150" height="110" rx="22"/><rect x="525" y="205" width="150" height="110" rx="22"/><rect x="775" y="205" width="150" height="110" rx="22"/>
- <rect x="275" y="405" width="150" height="110" rx="22"/><rect x="525" y="405" width="150" height="110" rx="22"/><rect x="775" y="405" width="150" height="110" rx="22"/>
- <rect x="82" y="535" width="145" height="105" rx="22"/><rect x="973" y="535" width="145" height="105" rx="22"/>
+<!-- orchard grove -->
+<rect x="330" y="55" width="740" height="178" rx="28" fill="#d6e5c4" stroke="#b3c99e" stroke-width="3"/>
+<use href="#fruit" x="390" y="103"/><use href="#fruit" x="390" y="183"/><use href="#fruit" x="478" y="103"/><use href="#fruit" x="478" y="183"/><use href="#fruit" x="566" y="103"/><use href="#fruit" x="566" y="183"/><use href="#fruit" x="654" y="103"/><use href="#fruit" x="654" y="183"/><use href="#fruit" x="742" y="103"/><use href="#fruit" x="742" y="183"/><use href="#fruit" x="830" y="103"/><use href="#fruit" x="830" y="183"/><use href="#fruit" x="918" y="103"/><use href="#fruit" x="918" y="183"/><use href="#fruit" x="1006" y="103"/><use href="#fruit" x="1006" y="183"/>
+<!-- greenhouse and raised beds -->
+<rect x="75" y="665" width="220" height="92" rx="18" fill="#d8e9d8" stroke="#80a995" stroke-width="5"/>
+<path d="M130 665 V757 M185 665 V757 M240 665 V757 M75 711 H295" stroke="#9abca9" stroke-width="4"/>
+<g fill="#a6c38c" stroke="#7f9e6d" stroke-width="3"><rect x="335" y="690" width="135" height="27" rx="8"/><rect x="335" y="730" width="135" height="27" rx="8"/><rect x="490" y="690" width="135" height="27" rx="8"/><rect x="490" y="730" width="135" height="27" rx="8"/></g>
+<!-- soft meandering paths -->
+<path d="M280 340 C390 270 1010 270 1120 340 L1120 575 C1000 645 400 645 280 575Z" fill="none" stroke="#faf7ec" stroke-width="34" stroke-linecap="round"/>
+<path d="M280 340 C390 270 1010 270 1120 340 L1120 575 C1000 645 400 645 280 575Z" fill="none" stroke="#c8bfa9" stroke-width="3" stroke-dasharray="5 12"/>
+<path d="M700 240 V675 M270 455 H1130" stroke="#faf7ec" stroke-width="24" stroke-linecap="round"/>
+<path d="M700 240 V675 M270 455 H1130" stroke="#c8bfa9" stroke-width="2.5" stroke-dasharray="5 12"/>
+<!-- private garden plots -->
+<g fill="#c7ddb8" stroke="#a8c394" stroke-width="3">
+ <rect x="330" y="265" width="170" height="135" rx="24"/><rect x="615" y="265" width="170" height="135" rx="24"/><rect x="900" y="265" width="170" height="135" rx="24"/>
+ <rect x="330" y="510" width="170" height="135" rx="24"/><rect x="615" y="510" width="170" height="135" rx="24"/><rect x="900" y="510" width="170" height="135" rx="24"/>
 </g>
-<!-- ten detached homes -->
-<use href="#home" x="350" y="260"/><use href="#home" x="600" y="260"/><use href="#home" x="850" y="260"/>
-<use href="#home" x="350" y="460"/><use href="#home" x="600" y="460"/><use href="#home" x="850" y="460"/>
-<use href="#home" x="155" y="588"/><use href="#home" x="1045" y="588"/>
-<use href="#home" x="275" y="382"/><use href="#home" x="925" y="382"/>
-<!-- shared community house -->
-<rect x="470" y="330" width="260" height="118" rx="20" fill="#e9d9b8" stroke="#b39a70" stroke-width="4"/>
-<path d="M455 365 L600 300 L745 365 L730 380 L600 330 L470 380Z" fill="#a27e56" stroke="#886b49" stroke-width="3"/>
-<rect x="565" y="374" width="70" height="74" rx="5" fill="#b9cbb1"/><rect x="493" y="378" width="48" height="34" rx="4" fill="#a4bca3"/><rect x="659" y="378" width="48" height="34" rx="4" fill="#a4bca3"/>
-<!-- entrance path -->
-<path d="M600 720 V635" stroke="#faf7ed" stroke-width="42"/><path d="M600 720 V635" stroke="#c5bda6" stroke-width="3" stroke-dasharray="7 9"/><path d="M548 642 H652" stroke="#8b7658" stroke-width="10" stroke-linecap="round"/>
-<!-- perimeter trees -->
-<use href="#tree" x="55" y="42"/><use href="#tree" x="55" y="678"/><use href="#tree" x="146" y="42"/><use href="#tree" x="146" y="678"/><use href="#tree" x="237" y="42"/><use href="#tree" x="237" y="678"/><use href="#tree" x="328" y="42"/><use href="#tree" x="328" y="678"/><use href="#tree" x="419" y="42"/><use href="#tree" x="419" y="678"/><use href="#tree" x="510" y="42"/><use href="#tree" x="510" y="678"/><use href="#tree" x="601" y="42"/><use href="#tree" x="601" y="678"/><use href="#tree" x="692" y="42"/><use href="#tree" x="692" y="678"/><use href="#tree" x="783" y="42"/><use href="#tree" x="783" y="678"/><use href="#tree" x="874" y="42"/><use href="#tree" x="874" y="678"/><use href="#tree" x="965" y="42"/><use href="#tree" x="965" y="678"/><use href="#tree" x="1056" y="42"/><use href="#tree" x="1056" y="678"/><use href="#tree" x="1147" y="42"/><use href="#tree" x="1147" y="678"/>
-<g fill="#e6b29a"><circle cx="255" cy="182" r="7"/><circle cx="910" cy="182" r="7"/><circle cx="245" cy="610" r="7"/><circle cx="955" cy="610" r="7"/></g>
+<!-- homes, arranged with generous gardens -->
+<use href="#cottage" x="415" y="330"/><use href="#cottage" x="700" y="330"/><use href="#cottage" x="985" y="330"/>
+<use href="#cottage" x="415" y="575"/><use href="#cottage" x="700" y="575"/><use href="#cottage" x="985" y="575"/>
+<use href="#cottage" x="285" y="455"/><use href="#cottage" x="1115" y="455"/>
+<use href="#cottage" x="310" y="700"/><use href="#cottage" x="1090" y="700"/>
+<!-- shared community home in the heart -->
+<rect x="555" y="395" width="290" height="125" rx="24" fill="#ead9b9" stroke="#b49a70" stroke-width="5"/>
+<path d="M540 430 L700 365 L860 430 L845 447 L700 395 L555 447Z" fill="#987653" stroke="#795f42" stroke-width="4"/>
+<rect x="675" y="445" width="50" height="75" rx="5" fill="#a9bea4"/><rect x="580" y="445" width="55" height="40" rx="5" fill="#a8c0a6"/><rect x="765" y="445" width="55" height="40" rx="5" fill="#a8c0a6"/>
+<!-- trees, flowers and seating nooks -->
+<use href="#tree" x="290" y="250"/><use href="#tree" x="365" y="250"/><use href="#tree" x="440" y="250"/><use href="#tree" x="515" y="250"/><use href="#tree" x="590" y="250"/><use href="#tree" x="665" y="250"/><use href="#tree" x="740" y="250"/><use href="#tree" x="815" y="250"/><use href="#tree" x="890" y="250"/><use href="#tree" x="965" y="250"/><use href="#tree" x="1040" y="250"/><use href="#tree" x="1115" y="250"/><use href="#tree" x="290" y="660"/><use href="#tree" x="365" y="660"/><use href="#tree" x="440" y="660"/><use href="#tree" x="515" y="660"/><use href="#tree" x="590" y="660"/><use href="#tree" x="665" y="660"/><use href="#tree" x="740" y="660"/><use href="#tree" x="815" y="660"/><use href="#tree" x="890" y="660"/><use href="#tree" x="965" y="660"/><use href="#tree" x="1040" y="660"/><use href="#tree" x="1115" y="660"/>
+<use href="#shrub" x="285" y="390"/><use href="#shrub" x="405" y="390"/><use href="#shrub" x="525" y="390"/><use href="#shrub" x="645" y="390"/><use href="#shrub" x="765" y="390"/><use href="#shrub" x="885" y="390"/><use href="#shrub" x="1005" y="390"/><use href="#shrub" x="1125" y="390"/><use href="#shrub" x="285" y="625"/><use href="#shrub" x="405" y="625"/><use href="#shrub" x="525" y="625"/><use href="#shrub" x="645" y="625"/><use href="#shrub" x="765" y="625"/><use href="#shrub" x="885" y="625"/><use href="#shrub" x="1005" y="625"/><use href="#shrub" x="1125" y="625"/>
+<g fill="#d98f79"><circle cx="530" cy="275" r="7"/><circle cx="865" cy="275" r="7"/><circle cx="525" cy="640" r="7"/><circle cx="870" cy="640" r="7"/><circle cx="300" cy="320" r="7"/><circle cx="1100" cy="320" r="7"/></g>
+<!-- entry path -->
+<path d="M700 820 V765" stroke="#faf7ec" stroke-width="42"/><path d="M700 820 V765" stroke="#c8bfa9" stroke-width="3" stroke-dasharray="6 10"/>
+<path d="M642 770 H758" stroke="#8a7658" stroke-width="12" stroke-linecap="round"/>
 </svg>
