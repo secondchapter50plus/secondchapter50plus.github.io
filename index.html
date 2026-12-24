@@ -487,6 +487,36 @@ footer .logo{color:white;margin-bottom:12px}
 .nav-featured{background:#c5a66b!important;color:#203b2e!important;padding:7px 14px;border-radius:22px;font-weight:800!important;box-shadow:0 3px 10px #234b3b18}
 .nav-featured:hover{background:#e0c88f!important;color:#183729!important}
 @media(max-width:850px){.nav-links .nav-featured{margin:7px 0;text-align:center!important;border-radius:12px}}
+
+/* Added navigation pathways and practical project details */
+.pathways-section{padding:58px 0;background:#f1f3ec}
+.pathways-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;max-width:1000px;margin:0 auto}
+.pathway-card{display:flex;flex-direction:column;align-items:flex-start;background:#fff;border:1px solid #e3e7dc;border-radius:20px;padding:30px;box-shadow:0 8px 26px rgba(35,75,59,.07)}
+.pathway-card h3{color:var(--green);font-size:22px;margin:8px 0}
+.pathway-card p{color:var(--muted);font-size:15px;margin:0 0 18px}
+.pathway-card .pathway-link{display:inline-block;margin-top:auto;padding:10px 20px;border-radius:25px;background:var(--green);color:#fff;font-weight:700}
+.pathway-card .pathway-link:hover{background:var(--gold);color:#203b2e}
+.pathway-icon{font-size:34px}
+.project-detail-section{padding:70px 0;background:#fff}
+.project-detail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.project-detail-card{padding:23px;background:#f7f7f1;border:1px solid #e7e8df;border-radius:16px}
+.project-detail-card h3{color:var(--green);font-size:18px;margin:0 0 9px}
+.project-detail-card p{color:#5d6b61;font-size:14px;line-height:2;margin:0}
+.project-note{max-width:950px;margin:26px auto 0;padding:20px 24px;border-right:4px solid var(--gold);background:#f7f5ed;color:#536258;border-radius:10px;line-height:2}
+[dir="ltr"] .project-note{border-right:0;border-left:4px solid var(--gold)}
+.participation-section{padding:72px 0;background:#eaf0e8}
+.participation-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.participation-card{background:#fff;border-radius:18px;padding:26px;border:1px solid #e1e7de}
+.participation-card h3{color:var(--green);margin:0 0 12px;font-size:20px}
+.participation-card p,.participation-card li{color:#59685e;font-size:14px;line-height:2}
+.participation-card ul{padding-inline-start:22px;margin:10px 0}
+.participation-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px}
+.participation-step{padding:17px 14px;background:#fff;border-radius:13px;text-align:center;border:1px solid #e1e7de}
+.participation-step strong{display:block;color:var(--green);margin-bottom:5px}
+.participation-step span{font-size:13px;color:#637166}
+@media(max-width:760px){.pathways-grid,.participation-grid{grid-template-columns:1fr}.project-detail-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.participation-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.pathway-card{padding:23px}}
+@media(max-width:520px){.project-detail-grid{grid-template-columns:1fr}.pathway-card h3{font-size:20px}}
+
 </style>
 </head>
 <body>
@@ -545,8 +575,8 @@ footer .logo{color:white;margin-bottom:12px}
         اینجا می‌توانی خانه‌ای از آنِ خودت داشته باشی، دوستی‌هایی تازه بسازی و روزهایی را زندگی کنی که همیشه آرزویش را داشتی؛ روزهایی پُر از شادی، آزادی، تجربه‌های تازه و لحظه‌های به‌یادماندنی.
       </p>
 
-      <a class="btn" href="#about" data-i="heroBtn1">با ایده ما آشنا شوید</a>
-      <a class="btn btn-outline" href="#contact" data-i="heroBtn2">همراه ما شوید</a>
+      <a class="btn" href="#home-options" data-i="heroBtn1">با ایده ما آشنا شوید</a>
+      <a class="btn btn-outline" href="#participation-model" data-i="heroBtn2">همراه ما شوید</a>
 
     </div>
   </div>
@@ -565,6 +595,31 @@ footer .logo{color:white;margin-bottom:12px}
 </div>
 </div>
 </section>
+
+<section id="audience-pathways" class="pathways-section">
+<div class="container">
+  <div class="section-title">
+    <h2>از کدام مسیر می‌خواهید همراه شوید؟</h2>
+    <p>چه به دنبال خانه‌ای مستقل برای آینده خود باشید و چه بخواهید در شکل‌گیری این مجموعه نقش داشته باشید، مسیر شما از همین‌جا آغاز می‌شود.</p>
+  </div>
+  <div class="pathways-grid">
+    <article class="pathway-card">
+      <span class="pathway-icon" aria-hidden="true">🏡</span>
+      <h3>برای متقاضیان خانه</h3>
+      <p>با مدل‌های خرید خانه مستقل، سفارش ساخت و امکان سکونت بلندمدت آشنا شوید؛ ترجیحات خود را درباره خانه، منطقه و امکانات مطرح کنید و در شکل‌گیری طرحی متناسب با نیازهای واقعی مشارکت داشته باشید.</p>
+      <a class="pathway-link" href="#home-options">بررسی گزینه‌های خانه</a>
+    </article>
+    <article class="pathway-card">
+      <span class="pathway-icon" aria-hidden="true">🤝</span>
+      <h3>برای سرمایه‌گذاران و مالکان زمین</h3>
+      <p>اگر زمین، سرمایه، تخصص یا توان اجرایی دارید، با مدل پیشنهادی مشارکت، مراحل بررسی و فرصت‌های همکاری آشنا شوید و برای گفت‌وگوی اولیه با ما در ارتباط باشید.</p>
+      <a class="pathway-link" href="#participation-model">بررسی فرصت‌های مشارکت</a>
+    </article>
+  </div>
+</div>
+</section>
+
+
 
 
 
@@ -601,6 +656,25 @@ footer .logo{color:white;margin-bottom:12px}
     <p style="text-align:center;margin-top:22px"><a class="btn" href="mailto:secondchapter50plus@gmail.com?subject=%D8%A7%D8%B9%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D8%A7%D9%82%D9%87%E2%80%8C%D9%85%D9%86%D8%AF%DB%8C%20%D8%A8%D8%B1%D8%A7%DB%8C%20%D8%AE%D8%B1%DB%8C%D8%AF%20%DB%8C%D8%A7%20%D8%B3%D8%A7%D8%AE%D8%AA%20%D8%AE%D8%A7%D9%86%D9%87">اعلام علاقه‌مندی برای خرید یا ساخت خانه</a></p>
     <p style="text-align:center">ایمیل: <a href="mailto:secondchapter50plus@gmail.com">secondchapter50plus@gmail.com</a></p>
   </div>
+</div>
+</section>
+
+
+<section id="home-design-and-services" class="project-detail-section">
+<div class="container">
+  <div class="section-title">
+    <h2>خانه شما؛ مستقل، شخصی و متناسب با شیوه زندگی‌تان</h2>
+    <p>هدف، ساخت خانه‌هایی یک‌شکل و یکسان نیست؛ هر خانه باید حریم خصوصی و آسایش داشته باشد و در عین حال با فضای سبز و امکانات مشترک مجموعه ارتباط برقرار کند.</p>
+  </div>
+  <div class="project-detail-grid">
+    <article class="project-detail-card"><h3>🏠 خانه‌های مستقل و کم‌طبقه</h3><p>خانه‌های خصوصی یک‌خوابه و دوخوابه، با طراحی‌های قابل بررسی و ترجیحاً دسترسی آسان، نور طبیعی و فضای مناسب برای زندگی روزمره.</p></article>
+    <article class="project-detail-card"><h3>🌿 حیاط و باغچه شخصی</h3><p>امکان داشتن حیاط، تراس یا باغچه اختصاصی در کنار باغ‌ها و فضاهای سبز مشترک؛ با حفظ فاصله و حریم مناسب میان خانه‌ها.</p></article>
+    <article class="project-detail-card"><h3>🛋️ انتخاب و شخصی‌سازی</h3><p>گفت‌وگو درباره متراژ، تعداد اتاق‌ها، فضای کار یا مطالعه، انباری، تراس و جزئیات کاربردی خانه بر اساس نیاز و بودجه متقاضیان.</p></article>
+    <article class="project-detail-card"><h3>🔧 خدمات نگهداری خانه</h3><p>امکان طراحی خدمتی اختیاری برای هماهنگی تعمیرات و رسیدگی به خانه در زمان سفر، با درخواست و توافق روشن صاحب خانه.</p></article>
+    <article class="project-detail-card"><h3>🌳 فضاها و امکانات مشترک</h3><p>فضای دورهمی، کافه یا غذاخوری اختیاری، کتابخانه، کارگاه، فعالیت‌های ورزشی و مسیرهای پیاده‌روی؛ متناسب با زمین و مراحل توسعه.</p></article>
+    <article class="project-detail-card"><h3>🚐 زندگی آسان‌تر و دسترس‌پذیر</h3><p>بررسی مسیرهای قابل استفاده برای افراد با توانایی‌های متفاوت، خدمات رفت‌وآمد گروهی و دسترسی مناسب به خدمات و نیازهای روزانه.</p></article>
+  </div>
+  <div class="project-note"><strong>نکته مهم:</strong> این موارد، چارچوب طراحی و امکانات پیشنهادی هستند؛ نه امکانات ساخته‌شده یا خدمات فعال. ترکیب نهایی بر اساس زمین انتخابی، نظر متقاضیان، امکان‌سنجی، هزینه نگهداری و منابع اجرایی تعیین خواهد شد.</div>
 </div>
 </section>
 
@@ -1254,6 +1328,36 @@ decoding="async">
 </div>
 </section>
 
+
+
+<section id="participation-model" class="participation-section">
+<div class="container">
+  <div class="section-title">
+    <h2>مسیر مشارکت؛ از پیشنهاد تا شکل‌گیری پروژه</h2>
+    <p>برای سرمایه‌گذاران، مالکان زمین و همراهان اجرایی، همکاری می‌تواند با بررسی ظرفیت‌ها و گفت‌وگوی شفاف آغاز شود.</p>
+  </div>
+  <div class="participation-grid">
+    <article class="participation-card">
+      <h3>برای مالک زمین</h3>
+      <p>اگر زمینی متناسب با چشم‌انداز پروژه در اختیار دارید یا امکان معرفی آن را می‌شناسید، می‌توانیم درباره تناسب زمین و شیوه‌های احتمالی همکاری گفت‌وگو کنیم.</p>
+      <ul><li>موقعیت، مساحت و دسترسی زمین</li><li>وضعیت مالکیت و کاربری</li><li>زیرساخت‌ها و شرایط محیطی</li><li>امکان مشارکت در توسعه یا ساخت</li></ul>
+    </article>
+    <article class="participation-card">
+      <h3>برای سرمایه‌گذار و شریک اجرایی</h3>
+      <p>اگر سرمایه، تجربه توسعه پروژه یا توان مدیریت و اجرا دارید، امکان بررسی مشارکت در مراحل طراحی، آماده‌سازی، ساخت یا راه‌اندازی مجموعه وجود دارد.</p>
+      <ul><li>بررسی تقاضا و ظرفیت مرحله نخست</li><li>تدوین مدل مالی و برآورد هزینه‌ها</li><li>تعریف نقش‌ها و مسئولیت‌ها</li><li>توافق‌های شفاف و مکتوب پیش از تعهد</li></ul>
+    </article>
+  </div>
+  <div class="participation-steps">
+    <div class="participation-step"><strong>۱. آشنایی</strong><span>معرفی ظرفیت و هدف همکاری</span></div>
+    <div class="participation-step"><strong>۲. ارزیابی</strong><span>بررسی اطلاعات و تناسب پیشنهاد</span></div>
+    <div class="participation-step"><strong>۳. امکان‌سنجی</strong><span>بررسی فنی، حقوقی و مالی</span></div>
+    <div class="participation-step"><strong>۴. توافق</strong><span>تعیین شرایط و تعهدات مکتوب</span></div>
+  </div>
+  <div class="project-note"><strong>شفافیت مالی:</strong> مدل درآمد، هزینه‌های ساخت و هزینه‌های اداره و نگهداری مجموعه باید جداگانه بررسی شوند. هیچ سود یا بازدهی تضمین‌شده‌ای اعلام نمی‌شود. در حال حاضر این بخش دعوت به گفت‌وگو و بررسی است، نه پیشنهاد قطعی سرمایه‌گذاری یا دریافت وجه.</div>
+  <p style="text-align:center;margin-top:24px"><a class="btn" href="mailto:secondchapter50plus@gmail.com?subject=%D9%BE%DB%8C%D8%B4%D9%86%D9%87%D8%A7%D8%AF%20%D9%85%D8%B4%D8%A7%D8%B1%DA%A9%D8%AA%20%D8%AF%D8%B1%20%D9%81%D8%B5%D9%84%20%D8%AF%D9%88%D9%85%20%D8%B2%D9%86%D8%AF%DA%AF%DB%8C">گفت‌وگو درباره مشارکت و سرمایه‌گذاری</a></p>
+</div>
+</section>
 
 <section id="living-legacy" class="legacy-section">
 <div class="container">
