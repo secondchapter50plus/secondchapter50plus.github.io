@@ -549,37 +549,48 @@ footer .logo{color:white;margin-bottom:12px}
 .community-impact-outro .button{display:inline-block;margin:8px 0 0;padding:12px 25px;border-radius:28px;background:#d7bd80;color:#203d30;font-weight:800}
 @media(max-width:760px){.community-impact-section{padding:54px 0}.community-impact-grid{grid-template-columns:1fr;gap:12px}.community-impact-grid article{padding:20px 18px}.community-impact-intro p{font-size:14px}.community-impact-intro .community-impact-lead{font-size:17px}}
 
-</style>
+
+/* Responsive seven-group navigation */
+.nav-group{position:relative;display:inline-block;font-size:inherit}
+.nav-group>summary{list-style:none;cursor:pointer;white-space:nowrap;color:inherit;padding:8px 2px;font-weight:600}
+.nav-group>summary::-webkit-details-marker{display:none}
+.nav-group>summary::after{content:"⌄";margin-inline-start:7px;color:#c5a66b}
+.nav-dropdown{position:absolute;top:100%;inset-inline-start:0;z-index:120;min-width:225px;padding:8px;background:#fff;border:1px solid #e6e8df;border-radius:12px;box-shadow:0 12px 28px rgba(24,55,41,.14);display:grid;gap:2px}
+.nav-dropdown a{display:block;padding:9px 12px;border-radius:8px;white-space:normal;color:#29372f;text-decoration:none}
+.nav-dropdown a:hover{background:#f3f4ed;color:#234b3b}
+#mobileMenuToggle{display:none}.menu-btn{display:none;cursor:pointer}
+@media(max-width:850px){
+ nav{position:relative;flex-wrap:wrap}
+ .nav-links,.navlinks{display:none;position:absolute;top:calc(100% + 7px);inset-inline:0;z-index:150;width:100%;max-height:72vh;overflow-y:auto;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;padding:12px 16px;background:#fff;border:1px solid #e6e8df;border-radius:16px;box-shadow:0 12px 30px rgba(24,55,41,.16);font-size:14px}
+ #mobileMenuToggle:checked ~ .nav-links,#mobileMenuToggle:checked ~ .navlinks{display:flex}
+ .nav-group{display:block;width:100%;padding:0;border-bottom:1px solid #edf0e9}
+ .nav-group>summary{display:block;width:100%;padding:12px 5px;font-size:15px;white-space:normal}
+ .nav-dropdown{position:static;min-width:0;margin:0 0 8px;padding:5px;background:#f8f7f1;border:0;border-radius:10px;box-shadow:none}
+ .nav-dropdown a{width:100%;padding:10px 12px;font-size:14px;border-bottom:1px solid #edf0e9}
+ .nav-links>a,.navlinks>a{display:block;width:100%;padding:12px 5px;font-size:15px;line-height:1.8;text-align:start;border-bottom:1px solid #edf0e9}
+ .nav-links .nav-featured,.navlinks .nav-featured{margin:8px 0;padding:10px 14px;text-align:center!important;border-radius:12px}
+ .menu-btn{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:6px 12px;border:1px solid #234b3b;border-radius:25px;background:#fff;color:#234b3b;font-size:19px}
+ .nav-actions{display:flex;align-items:center;gap:9px}
+}</style>
 </head>
 <body>
 
 <header>
 <div class="container">
-<nav>
+<nav aria-label="منوی اصلی">
 <a class="logo" href="#home">SECOND CHAPTER <span>50 PLUS</span></a>
 <input type="checkbox" id="mobileMenuToggle" aria-label="باز کردن منو">
 <div class="nav-links" id="navLinks">
-<a class="nav-featured" href="/magazine/independent-living-vs-nursing-home/">انتخابی برای زندگی مستقل</a>
-<a href="#about" data-i="nav1">درباره ما</a>
-<a href="#village" data-i="nav2">دهکده ما</a>
-<a href="#home-options">خرید یا ساخت خانه</a>
-<a href="#dream-homes" data-i="nav10">خانه‌های رؤیایی</a>
-<a href="#life-experiences">زندگی و تجربه‌ها</a>
+<details class="nav-group"><summary>آشنایی با فصل دوم زندگی</summary><div class="nav-dropdown"><a href="#about">درباره ما</a><a href="#village">دهکده ما</a><a href="/magazine/independent-living-vs-nursing-home/">زندگی مستقل؛ انتخابی تازه</a></div></details>
+<details class="nav-group"><summary>خانه‌ها و شیوه سکونت</summary><div class="nav-dropdown"><a href="#home-options">خرید یا ساخت خانه</a><a href="#dream-homes">خانه‌های رؤیایی</a></div></details>
+<details class="nav-group"><summary>زندگی و تجربه‌ها</summary><div class="nav-dropdown"><a href="#life-experiences">زندگی و تجربه‌ها</a><a href="#health">سلامت و نشاط</a></div></details>
 <a class="nav-featured" href="/travel/">سفرهای گروهی</a>
-<a href="#health" data-i="nav4">سلامت و نشاط</a>
-<a href="/magazine/" data-i="nav6">دانش روز</a>
-<details class="tools-menu"><summary>ابزارهای کاربردی</summary><div class="tools-dropdown"><a href="/magazine/memory-and-alzheimers-after-50/#memory-workbook">تمرین تقویت حافظه</a><a href="/tools/travel-checklist/">چک‌لیست سفر</a><a href="/tools/lab-results/">راهنمای تفسیر جواب آزمایش و گزارش آموزشی</a><a href="/tools/weekly-activity/">برنامه هفتگی زندگی فعال</a></div></details>
-<a href="#partners" data-i="nav8">مشارکت و سرمایه‌گذاری</a>
-<a href="#living-legacy">میراثی برای زندگی</a>
-<a href="#faq" data-i="nav11">سؤالات متداول</a>
-<details class="tools-menu project-menu"><summary>مسیر و شفافیت</summary><div class="tools-dropdown"><a href="/project-journey/">مسیر شکل‌گیری پروژه</a><a href="/project-transparency/">شفافیت پروژه</a></div></details>
-<a href="#contact" data-i="nav7">ارتباط با ما</a>
-</div>
-<div class="nav-actions">
-<a class="lang-btn" id="languageToggle" href="/en/" lang="en" hreflang="en" aria-label="English version">EN</a>
-<label class="menu-btn" for="mobileMenuToggle" aria-label="باز کردن منو">☰</label>
-</div>
-</nav>
+<details class="nav-group"><summary>مجله و ابزارهای کاربردی</summary><div class="nav-dropdown"><a href="/magazine/">دانش روز و مجله</a><a href="/magazine/memory-and-alzheimers-after-50/#memory-workbook">تمرین تقویت حافظه</a><a href="/tools/travel-checklist/">چک‌لیست سفر</a><a href="/tools/lab-results/">راهنمای تفسیر جواب آزمایش و گزارش آموزشی</a><a href="/tools/weekly-activity/">برنامه هفتگی زندگی فعال</a></div></details>
+<details class="nav-group"><summary>همکاری و سرمایه‌گذاری</summary><div class="nav-dropdown"><a href="#partners">مشارکت و سرمایه‌گذاری</a><a href="#living-legacy">میراثی برای زندگی</a></div></details>
+<details class="nav-group"><summary>مسیر و شفافیت</summary><div class="nav-dropdown"><a href="/project-journey/">مسیر شکل‌گیری پروژه</a><a href="/project-transparency/">شفافیت پروژه</a></div></details>
+<details class="nav-group"><summary>ارتباط با ما</summary><div class="nav-dropdown"><a href="#faq">سؤالات متداول</a><a href="#contact">ارتباط با ما</a></div></details>
+<a class="nav-featured nav-legacy" href="/legacy/">میراثی ماندگار بسازیم</a>
+</div><div class="nav-actions"><a class="lang-btn" id="languageToggle" href="/en/" lang="en" hreflang="en" aria-label="English version">EN</a><label class="menu-btn" for="mobileMenuToggle" aria-label="باز کردن منو">☰</label></div></nav>
 </div>
 </header>
 
