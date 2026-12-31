@@ -76,7 +76,7 @@
     .life-map .resource-links{display:flex;flex-wrap:wrap;gap:9px}
     .life-map .resource-links a{display:inline-block;background:#eef3ec;border:1px solid #dce7d9;border-radius:999px;padding:7px 12px;text-decoration:none;font-weight:600}
     .life-map .privacy{font-size:.83rem;color:var(--muted)}
-    @media print{body{background:#fff}.life-map .tool-actions,.life-map form,.life-map .privacy,header,nav,.back{display:none!important}.life-map .result{display:block!important;border:0}.life-map{box-shadow:none;border:0}}
+    @media print{body{background:#fff}body *{visibility:hidden!important}#life-map-tool,#life-map-tool *{visibility:visible!important}#life-map-tool{position:absolute;left:0;top:0;width:100%;margin:0;padding:18px;box-shadow:none;border:0}#life-map-tool .tool-actions,#life-map-tool form,#life-map-tool .privacy{display:none!important}#life-map-tool .result{display:block!important;border:0}}
 
     @media(max-width:600px){main{width:94%;margin:17px auto 32px;padding:19px 15px;border-radius:15px}nav{font-size:.8rem}p,li{font-size:15px}h2{margin-top:28px;padding:9px 12px}.lead{font-size:1.02rem;padding:14px 15px}.toc ul{columns:1}.toc{padding:14px 17px}}
   </style>
