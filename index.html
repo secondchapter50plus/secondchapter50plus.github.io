@@ -571,7 +571,18 @@ footer .logo{color:white;margin-bottom:12px}
  .nav-links .nav-featured,.navlinks .nav-featured{margin:8px 0;padding:10px 14px;text-align:center!important;border-radius:12px}
  .menu-btn{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:6px 12px;border:1px solid #234b3b;border-radius:25px;background:#fff;color:#234b3b;font-size:19px}
  .nav-actions{display:flex;align-items:center;gap:9px}
-}</style>
+}
+/* Desktop dropdowns open on hover and close on pointer leave */
+@media (hover: hover) and (pointer: fine) and (min-width: 851px) {
+  .nav-group[open] > .nav-dropdown {
+    animation: navDropdownEnter .16s ease-out;
+  }
+  @keyframes navDropdownEnter {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+</style>
 </head>
 <body>
 
@@ -2000,6 +2011,47 @@ function sendEmail(event){
  window.location.href = "mailto:secondchapter50plus@gmail.com?subject="+subject+"&body="+body;
 }
 if(currentLanguage === "en") applyLanguage("en");
+</script>
+<script>
+/* Desktop: hover to open, leave to close. Touch/mobile: keep click-to-toggle. */
+(function () {
+  const hoverDevice = window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 851px)");
+  const groups = document.querySelectorAll(".nav-group");
+
+  groups.forEach(function (group) {
+    const summary = group.querySelector(":scope > summary");
+    if (!summary) return;
+
+    group.addEventListener("pointerenter", function (event) {
+      if (hoverDevice.matches && event.pointerType === "mouse") {
+        group.open = true;
+      }
+    });
+
+    group.addEventListener("pointerleave", function (event) {
+      if (hoverDevice.matches && event.pointerType === "mouse") {
+        group.open = false;
+      }
+    });
+
+    summary.addEventListener("click", function (event) {
+      if (hoverDevice.matches) {
+        event.preventDefault();
+        group.open = true;
+      }
+    });
+
+    group.addEventListener("focusin", function () {
+      if (hoverDevice.matches) group.open = true;
+    });
+
+    group.addEventListener("focusout", function (event) {
+      if (hoverDevice.matches && !group.contains(event.relatedTarget)) {
+        group.open = false;
+      }
+    });
+  });
+})();
 </script>
 </body>
 </html>
