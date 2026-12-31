@@ -1,21 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 120" role="img" aria-labelledby="title desc">
-  <title id="title">Second Chapter 50 Plus</title>
-  <desc id="desc">A welcoming home beside a flourishing tree, with a golden path beneath them.</desc>
-  <g fill="none" stroke="#234b3b" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M65 51 91 29l27 22" stroke-width="5.5"/>
-    <path d="M72 48v47h38V48" stroke-width="5.5"/>
-    <path d="M86 95V75h12v20" stroke-width="4"/>
-    <path d="M78 61h8v8h-8z" fill="#c5a66b" stroke="none"/>
-    <path d="M45 94V58m0 16-15-12m15 2 15-13m-15 28-13-2" stroke-width="5"/>
-  </g>
-  <g fill="#477b50">
-    <circle cx="28" cy="48" r="12"/><circle cx="44" cy="37" r="14"/>
-    <circle cx="60" cy="49" r="12"/><circle cx="35" cy="62" r="10"/>
-    <circle cx="54" cy="63" r="10"/>
-  </g>
-  <g fill="#79a65f">
-    <circle cx="25" cy="36" r="7"/><circle cx="48" cy="22" r="8"/>
-    <circle cx="64" cy="38" r="7"/>
-  </g>
-  <path d="M12 106c25-9 48-9 69-4 17 4 31 4 47-2" fill="none" stroke="#c5a66b" stroke-width="5" stroke-linecap="round"/>
+<title id="title">Second Chapter 50 Plus</title>
+<desc id="desc">A flourishing tree and a welcoming home connected by a golden path.</desc>
+<circle cx="116" cy="18" r="7" fill="#c5a66b"/>
+<path d="M20 54c-5-10 2-22 14-23 2-12 16-18 26-10 11-3 22 6 20 18 8 8 4 22-7 26-5 5-12 6-19 5H34c-8 0-13-6-14-16Z" fill="#477b50"/>
+<path d="M44 65v29m0-17-13-10m13 3 14-13m-14 29-11-2" fill="none" stroke="#234b3b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M73 51 98 29l26 22M80 48v47h37V48" fill="none" stroke="#234b3b" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M94 95V75h12v20" fill="none" stroke="#234b3b" stroke-width="4" stroke-linejoin="round"/>
+<rect x="84" y="60" width="8" height="8" rx="1.5" fill="#c5a66b"/>
+<path d="M12 106c25-8 49-8 72-3 17 4 31 4 44-2" fill="none" stroke="#c5a66b" stroke-width="5" stroke-linecap="round"/>
 </svg>
