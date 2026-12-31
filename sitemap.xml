@@ -81,4 +81,6 @@
   <url><loc>https://secondchapter50plus.github.io/en/project-journey/</loc></url>
   <url><loc>https://secondchapter50plus.github.io/project-transparency/</loc></url>
   <url><loc>https://secondchapter50plus.github.io/en/project-transparency/</loc></url>
+  <url><loc>https://secondchapter50plus.github.io/legacy/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://secondchapter50plus.github.io/en/legacy/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
