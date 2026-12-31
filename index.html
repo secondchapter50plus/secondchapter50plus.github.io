@@ -572,6 +572,35 @@ footer .logo{color:white;margin-bottom:12px}
  .menu-btn{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:6px 12px;border:1px solid #234b3b;border-radius:25px;background:#fff;color:#234b3b;font-size:19px}
  .nav-actions{display:flex;align-items:center;gap:9px}
 }
+/* Tighter spacing for the main navigation */
+@media (min-width: 851px) {
+  .nav-links {
+    column-gap: 13px;
+    row-gap: 4px;
+  }
+}
+
+/* Compact, comfortable spacing in the mobile navigation */
+@media (max-width: 850px) {
+  .nav-group > summary {
+    padding: 8px 5px;
+    line-height: 1.6;
+  }
+  .nav-links > a,
+  .navlinks > a {
+    padding: 8px 5px;
+    line-height: 1.6;
+  }
+  .nav-links .nav-featured,
+  .navlinks .nav-featured {
+    margin: 4px 0;
+    padding: 7px 12px;
+  }
+  .tools-menu {
+    padding: 7px 5px;
+  }
+}
+
 /* Desktop dropdowns open on hover and close on pointer leave */
 @media (hover: hover) and (pointer: fine) and (min-width: 851px) {
   .nav-group[open] > .nav-dropdown {
