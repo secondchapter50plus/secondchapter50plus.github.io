@@ -123,7 +123,18 @@
  .nav-links .nav-featured,.navlinks .nav-featured{margin:8px 0;padding:10px 14px;text-align:center!important;border-radius:12px}
  .menu-btn{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:6px 12px;border:1px solid #234b3b;border-radius:25px;background:#fff;color:#234b3b;font-size:19px}
  .nav-actions{display:flex;align-items:center;gap:9px}
-}</style>
+}
+/* Desktop dropdowns open on hover and close on pointer leave */
+@media (hover: hover) and (pointer: fine) and (min-width: 851px) {
+  .nav-group[open] > .nav-dropdown {
+    animation: navDropdownEnter .16s ease-out;
+  }
+  @keyframes navDropdownEnter {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+</style>
 </head>
 <body>
 <header><div class="container"><nav aria-label="Main navigation">
@@ -450,4 +461,45 @@ A new chapter of life, filled with discoveries, adventures, companionship, and m
 <div class="contact-box"><h3>Send a Message</h3><p>To get in touch, email us directly. Please include a short introduction and the subject of your message.</p><a class="button" href="mailto:secondchapter50plus@gmail.com?subject=Second%20Chapter%2050%20Plus%20Enquiry">Write to Us</a></div>
 </div></div></section>
 </main><footer><p>SECOND CHAPTER 50 PLUS — A place to live life anew.</p><p><a href="/">Persian version</a> · <a href="#home">Back to top</a></p></footer>
+<script>
+/* Desktop: hover to open, leave to close. Touch/mobile: keep click-to-toggle. */
+(function () {
+  const hoverDevice = window.matchMedia("(hover: hover) and (pointer: fine) and (min-width: 851px)");
+  const groups = document.querySelectorAll(".nav-group");
+
+  groups.forEach(function (group) {
+    const summary = group.querySelector(":scope > summary");
+    if (!summary) return;
+
+    group.addEventListener("pointerenter", function (event) {
+      if (hoverDevice.matches && event.pointerType === "mouse") {
+        group.open = true;
+      }
+    });
+
+    group.addEventListener("pointerleave", function (event) {
+      if (hoverDevice.matches && event.pointerType === "mouse") {
+        group.open = false;
+      }
+    });
+
+    summary.addEventListener("click", function (event) {
+      if (hoverDevice.matches) {
+        event.preventDefault();
+        group.open = true;
+      }
+    });
+
+    group.addEventListener("focusin", function () {
+      if (hoverDevice.matches) group.open = true;
+    });
+
+    group.addEventListener("focusout", function (event) {
+      if (hoverDevice.matches && !group.contains(event.relatedTarget)) {
+        group.open = false;
+      }
+    });
+  });
+})();
+</script>
 </body></html>
