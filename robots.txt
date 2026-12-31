@@ -2,5 +2,3 @@ User-agent: *
 Allow: /
 
 Sitemap: https://secondchapter50plus.github.io/sitemap.xml
-Sitemap: https://secondchapter50plus.github.io/sitemap.txt
-Sitemap: https://secondchapter50plus.github.io/sitemap-search.xml
