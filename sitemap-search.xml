@@ -12,9 +12,7 @@
   <url>
     <loc>https://secondchapter50plus.github.io/magazine/life-after-50-new-chapter/</loc>
   </url>
-  <url>
-    <loc>https://secondchapter50plus.github.io/en/magazine/life-after-50-new-chapter/</loc>
-  </url>
+  <url><loc>https://secondchapter50plus.github.io/en/magazine/life-after-50-new-chapter/</loc><lastmod>2026-12-31</lastmod></url>
   <url>
     <loc>https://secondchapter50plus.github.io/magazine/daily-walking/</loc>
   </url>
@@ -60,10 +58,22 @@
   <url><loc>https://secondchapter50plus.github.io/en/tools/travel-checklist/</loc></url>
   <url><loc>https://secondchapter50plus.github.io/tools/lab-results/</loc></url>
   <url><loc>https://secondchapter50plus.github.io/en/tools/lab-results/</loc></url>
-  <url><loc>https://secondchapter50plus.github.io/magazine/independent-living-vs-nursing-home/</loc></url>
-  <url><loc>https://secondchapter50plus.github.io/en/magazine/independent-living-vs-nursing-home/</loc></url>
-  <url><loc>https://secondchapter50plus.github.io/magazine/secrets-of-aging-well-after-50/</loc></url>
-  <url><loc>https://secondchapter50plus.github.io/en/magazine/secrets-of-aging-well-after-50/</loc></url>
+    <url>
+    <loc>https://secondchapter50plus.github.io/magazine/independent-living-vs-nursing-home/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+    <url>
+    <loc>https://secondchapter50plus.github.io/en/magazine/independent-living-vs-nursing-home/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+    <url>
+    <loc>https://secondchapter50plus.github.io/magazine/secrets-of-aging-well-after-50/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+    <url>
+    <loc>https://secondchapter50plus.github.io/en/magazine/secrets-of-aging-well-after-50/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
   <url>
     <loc>https://secondchapter50plus.github.io/tools/weekly-activity/</loc>
   </url>
@@ -72,4 +82,17 @@
   </url>
   <url><loc>https://secondchapter50plus.github.io/magazine/mudras-yoga-hands/</loc></url>
   <url><loc>https://secondchapter50plus.github.io/en/magazine/mudras-yoga-hands/</loc></url>
+
+  <url><loc>https://secondchapter50plus.github.io/community-impact/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://secondchapter50plus.github.io/en/community-impact/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://secondchapter50plus.github.io/travel/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://secondchapter50plus.github.io/en/travel/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://secondchapter50plus.github.io/project-journey/</loc></url>
+  <url><loc>https://secondchapter50plus.github.io/en/project-journey/</loc></url>
+  <url><loc>https://secondchapter50plus.github.io/project-transparency/</loc></url>
+  <url><loc>https://secondchapter50plus.github.io/en/project-transparency/</loc></url>
+  <url><loc>https://secondchapter50plus.github.io/legacy/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://secondchapter50plus.github.io/en/legacy/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://secondchapter50plus.github.io/beyond-borders/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://secondchapter50plus.github.io/en/beyond-borders/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
