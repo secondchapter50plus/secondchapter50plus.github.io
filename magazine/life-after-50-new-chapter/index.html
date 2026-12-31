@@ -55,6 +55,29 @@
     a{overflow-wrap:anywhere;color:#38644d}
     footer{border-top:1px solid var(--line);margin-top:35px;padding-top:20px;color:var(--muted);font-size:.9rem}
     .back{display:inline-block;margin-top:8px;background:var(--green);color:#fff;padding:10px 22px;border-radius:25px;text-decoration:none;font-weight:700}
+
+    .life-map{margin:32px 0;padding:clamp(18px,3vw,28px);background:linear-gradient(145deg,#f5f8f3,#fffaf0);border:1px solid #dfe8dc;border-radius:18px;box-shadow:0 8px 24px #234b3b0c}
+    .life-map .tool-intro{color:#526458;margin-top:0}
+    .life-map fieldset{border:1px solid #e2e7de;border-radius:13px;background:#fff;padding:15px 17px;margin:17px 0}
+    .life-map legend{font-weight:800;color:var(--green);padding:0 7px}
+    .life-map .choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:9px}
+    .life-map label.choice{display:flex;align-items:flex-start;gap:9px;padding:10px 11px;border:1px solid #e7e9e2;border-radius:10px;background:#fff;cursor:pointer;font-size:.94rem}
+    .life-map input[type=radio],.life-map input[type=checkbox]{accent-color:var(--green);margin-top:7px;flex:0 0 auto}
+    .life-map select,.life-map textarea{width:100%;font:inherit;color:var(--ink);padding:11px 12px;border:1px solid #dce3d9;border-radius:10px;background:#fff}
+    .life-map textarea{min-height:90px;resize:vertical}
+    .life-map .tool-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+    .life-map button{font:inherit;font-weight:700;border:0;border-radius:999px;padding:11px 19px;cursor:pointer;background:var(--green);color:#fff}
+    .life-map button.secondary{background:#f1eadb;color:#4d493d;border:1px solid #e6d8bd}
+    .life-map .result{margin-top:22px;padding:20px;background:#fff;border:1px solid #e2e8df;border-radius:14px}
+    .life-map .result h3{margin-top:16px}
+    .life-map .result .priority{background:#f7f4eb;border-right:4px solid var(--gold);padding:12px 15px;border-radius:9px}
+    .life-map .week-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+    .life-map .week-card{padding:12px;background:#f7f8f4;border:1px solid #e7ebe3;border-radius:10px}
+    .life-map .resource-links{display:flex;flex-wrap:wrap;gap:9px}
+    .life-map .resource-links a{display:inline-block;background:#eef3ec;border:1px solid #dce7d9;border-radius:999px;padding:7px 12px;text-decoration:none;font-weight:600}
+    .life-map .privacy{font-size:.83rem;color:var(--muted)}
+    @media print{body{background:#fff}.life-map .tool-actions,.life-map form,.life-map .privacy,header,nav,.back{display:none!important}.life-map .result{display:block!important;border:0}.life-map{box-shadow:none;border:0}}
+
     @media(max-width:600px){main{width:94%;margin:17px auto 32px;padding:19px 15px;border-radius:15px}nav{font-size:.8rem}p,li{font-size:15px}h2{margin-top:28px;padding:9px 12px}.lead{font-size:1.02rem;padding:14px 15px}.toc ul{columns:1}.toc{padding:14px 17px}}
   </style>
   <script type="application/ld+json">
@@ -97,6 +120,7 @@
       <li><a href="#work-money">کار و درآمد تازه</a></li>
       <li><a href="#living">انتخاب محیط زندگی</a></li>
       <li><a href="#plan">برنامه عملی ۳۰ روزه</a></li>
+      <li><a href="#life-map-tool">ابزار تعاملی نقشه فصل تازه زندگی من</a></li>
       <li><a href="#help">چه زمانی کمک تخصصی بگیریم؟</a></li>
       <li><a href="#faq">پرسش‌های رایج</a></li>
     </ul></div>
@@ -262,6 +286,102 @@
       <p>از خودتان بپرسید: کدام فعالیت به من انرژی داد؟ کدام ارتباط را دوست دارم ادامه دهم؟ چه چیزی بیش از حد دشوار یا پرهزینه بود؟ در ماه آینده فقط یک تغییر را حفظ یا اصلاح می‌کنم: چه تغییری؟</p>
     </div>
 
+    
+    <section class="life-map" id="life-map-tool" aria-labelledby="life-map-title">
+      <h2 id="life-map-title">ابزار تعاملی: نقشه فصل تازه زندگی من</h2>
+      <p class="tool-intro">این ابزار برای افراد شاغل، در آستانه بازنشستگی یا بازنشسته و هر کسی است که می‌خواهد سبک زندگی تازه‌ای بسازد. پاسخ درست یا غلط وجود ندارد؛ قرار است اولویت‌های خودتان را روشن کنید و از یک قدم کوچک و واقع‌بینانه شروع کنید.</p>
+      <div class="note"><strong>پیش از شروع:</strong> لازم نیست همه بخش‌های زندگی را هم‌زمان تغییر دهید. اگر خسته‌اید، زمان بازیابی انرژی را هم در برنامه بگنجانید. هدف، ساختن زندگی متناسب با شرایط واقعی شماست، نه پُرکردن تقویم.</div>
+      <form id="life-map-form">
+        <fieldset>
+          <legend>۱. اکنون در کدام مرحله زندگی هستید؟</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="stage" value="در حال حاضر شاغلم و به آینده فکر می‌کنم" required>در حال حاضر شاغلم و به آینده فکر می‌کنم</label>
+            <label class="choice"><input type="radio" name="stage" value="به‌تازگی بازنشسته شده‌ام">به‌تازگی بازنشسته شده‌ام</label>
+            <label class="choice"><input type="radio" name="stage" value="مدتی از بازنشستگی‌ام گذشته است">مدتی از بازنشستگی‌ام گذشته است</label>
+            <label class="choice"><input type="radio" name="stage" value="کارم ناخواسته یا به‌دلیل شرایط زندگی متوقف شده است">کارم ناخواسته یا به‌دلیل شرایط زندگی متوقف شده است</label>
+            <label class="choice"><input type="radio" name="stage" value="هنوز شاغلم اما به تغییر مسیر فکر می‌کنم">هنوز شاغلم اما به تغییر مسیر فکر می‌کنم</label>
+            <label class="choice"><input type="radio" name="stage" value="در مرحله دیگری از زندگی هستم">در مرحله دیگری از زندگی هستم</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>۲. در حال حاضر کدام موضوع‌ها بیشتر به توجه نیاز دارند؟ (می‌توانید چند مورد انتخاب کنید.)</legend>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="challenge" value="هدف و برنامه روزانه">پیدا کردن هدف و برنامه روزانه</label>
+            <label class="choice"><input type="checkbox" name="challenge" value="تنهایی و ارتباط اجتماعی">تنهایی و ارتباط اجتماعی</label>
+            <label class="choice"><input type="checkbox" name="challenge" value="سلامت، انرژی و تحرک">سلامت، انرژی و تحرک</label>
+            <label class="choice"><input type="checkbox" name="challenge" value="درآمد و امنیت مالی">درآمد و امنیت مالی</label>
+            <label class="choice"><input type="checkbox" name="challenge" value="تغییر نقش و هویت پس از کار">تغییر نقش و هویت پس از کار</label>
+            <label class="choice"><input type="checkbox" name="challenge" value="رابطه با همسر یا خانواده">رابطه با همسر یا خانواده</label>
+            <label class="choice"><input type="checkbox" name="challenge" value="محل زندگی و استقلال">محل زندگی و استقلال</label>
+            <label class="choice"><input type="checkbox" name="challenge" value="یادگیری و تجربه‌های تازه">یادگیری و تجربه‌های تازه</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>۳. دوست دارید چه چیزهایی بیشتر وارد زندگی‌تان شود؟ (حداکثر سه مورد)</legend>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="interest" value="سفر و گردشگری">سفر و گردشگری</label>
+            <label class="choice"><input type="checkbox" name="interest" value="یادگیری و فناوری">یادگیری و فناوری</label>
+            <label class="choice"><input type="checkbox" name="interest" value="دوستی و فعالیت گروهی">دوستی و فعالیت گروهی</label>
+            <label class="choice"><input type="checkbox" name="interest" value="کار، درآمد یا انتقال تجربه">کار، درآمد یا انتقال تجربه</label>
+            <label class="choice"><input type="checkbox" name="interest" value="ورزش و طبیعت">ورزش و طبیعت</label>
+            <label class="choice"><input type="checkbox" name="interest" value="هنر و سرگرمی">هنر و سرگرمی</label>
+            <label class="choice"><input type="checkbox" name="interest" value="خانواده و روابط نزدیک">خانواده و روابط نزدیک</label>
+            <label class="choice"><input type="checkbox" name="interest" value="فعالیت داوطلبانه و کمک به دیگران">فعالیت داوطلبانه و کمک به دیگران</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>۴. با توجه به انرژی و شرایط جسمی فعلی، چه نوع برنامه‌ای برایتان مناسب‌تر است؟</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="energy" value="برنامه آرام و تدریجی" required>برنامه آرام و تدریجی</label>
+            <label class="choice"><input type="radio" name="energy" value="فعالیت متعادل با استراحت کافی">فعالیت متعادل با استراحت کافی</label>
+            <label class="choice"><input type="radio" name="energy" value="برنامه فعال و متنوع">برنامه فعال و متنوع</label>
+            <label class="choice"><input type="radio" name="energy" value="ابتدا نیاز به استراحت و بازیابی دارم">ابتدا نیاز به استراحت و بازیابی دارم</label>
+            <label class="choice"><input type="radio" name="energy" value="محدودیت یا مراقبت جسمی خاصی دارم">محدودیت یا مراقبت جسمی خاصی دارم</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>۵. واقع‌بینانه چقدر زمان می‌توانید اختصاص دهید؟</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="time" value="روزانه ۱۵ تا ۳۰ دقیقه" required>روزانه ۱۵ تا ۳۰ دقیقه</label>
+            <label class="choice"><input type="radio" name="time" value="روزانه حدود یک ساعت">روزانه حدود یک ساعت</label>
+            <label class="choice"><input type="radio" name="time" value="روزانه دو تا سه ساعت">روزانه دو تا سه ساعت</label>
+            <label class="choice"><input type="radio" name="time" value="چند ساعت در هفته">چند ساعت در هفته</label>
+            <label class="choice"><input type="radio" name="time" value="فعلاً زمان ثابتی ندارم">فعلاً زمان ثابتی ندارم</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>۶. ترجیح می‌دهید فعالیت‌ها را چگونه انجام دهید؟</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="social" value="بیشتر به‌تنهایی و با استقلال" required>بیشتر به‌تنهایی و با استقلال</label>
+            <label class="choice"><input type="radio" name="social" value="با یک همراه یا دوست">با یک همراه یا دوست</label>
+            <label class="choice"><input type="radio" name="social" value="در گروه‌ها و جمع‌های کوچک">در گروه‌ها و جمع‌های کوچک</label>
+            <label class="choice"><input type="radio" name="social" value="ترکیبی از زمان شخصی و فعالیت گروهی">ترکیبی از زمان شخصی و فعالیت گروهی</label>
+            <label class="choice"><input type="radio" name="social" value="هنوز مطمئن نیستم">هنوز مطمئن نیستم</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>۷. برای شروع، چه سطحی از هزینه برایتان مناسب است؟</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="budget" value="ترجیحاً بدون هزینه یا بسیار کم‌هزینه" required>ترجیحاً بدون هزینه یا بسیار کم‌هزینه</label>
+            <label class="choice"><input type="radio" name="budget" value="هزینه محدود و قابل پیش‌بینی">هزینه محدود و قابل پیش‌بینی</label>
+            <label class="choice"><input type="radio" name="budget" value="برای گزینه ارزشمند بودجه‌ای در نظر می‌گیرم">برای گزینه ارزشمند بودجه‌ای در نظر می‌گیرم</label>
+            <label class="choice"><input type="radio" name="budget" value="فعلاً باید اولویت مالی‌ام را روشن کنم">فعلاً باید اولویت مالی‌ام را روشن کنم</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>۸. اگر فقط یک تغییر را در سه ماه آینده محقق کنید، دوست دارید چه باشد؟</legend>
+          <textarea name="personalGoal" maxlength="500" placeholder="مثلاً هفته‌ای یک بار سفر کوتاه بروم، دوستان تازه پیدا کنم، کار پاره‌وقت مناسبی آغاز کنم یا برنامه روزانه منظم‌تری داشته باشم."></textarea>
+        </fieldset>
+        <div class="tool-actions">
+          <button type="submit">ساخت نقشه شخصی من</button>
+          <button class="secondary" type="reset">پاک کردن پاسخ‌ها</button>
+        </div>
+      </form>
+      <div id="life-map-result" class="result" hidden aria-live="polite"></div>
+      <p class="privacy">حریم خصوصی: پاسخ‌ها فقط در همین صفحه برای ساختن نتیجه استفاده می‌شوند؛ به سرور ارسال نمی‌شوند و در حافظه دائمی مرورگر ذخیره نمی‌شوند. با بستن یا تازه‌سازی صفحه، پاسخ‌ها از بین می‌روند.</p>
+    </section>
+
+
     <h2 id="help">۱۶. چه زمانی بهتر است از متخصص کمک بگیریم؟</h2>
     <p>ناراحتی و دلتنگی در دوره تغییر طبیعی است، اما اگر غم، اضطراب یا بی‌علاقگی بیشتر روزها ادامه دارد و زندگی روزمره را مختل می‌کند، کمک‌گرفتن نشانه آگاهی و مراقبت از خود است. به‌ویژه اگر برای دو هفته یا بیشتر چند مورد از این نشانه‌ها را تجربه می‌کنید، با پزشک یا متخصص سلامت روان گفت‌وگو کنید:</p>
     <ul>
@@ -311,6 +431,89 @@
     <p>این مطلب برای آگاهی عمومی تهیه شده است و جایگزین تشخیص، درمان یا توصیه پزشکی و روان‌شناختی فردی نیست.</p>
     <p><a class="back" href="https://secondchapter50plus.github.io/#magazine">بازگشت به مجله زندگی</a></p>
   </footer>
+
+<script>
+(function(){
+ const form=document.getElementById('life-map-form');
+ const result=document.getElementById('life-map-result');
+ if(!form||!result)return;
+ const $=name=>form.querySelector('[name="'+name+'"]:checked');
+ const all=name=>Array.from(form.querySelectorAll('[name="'+name+'"]:checked')).map(x=>x.value);
+ const esc=value=>String(value||'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+ const resources={
+  'سفر و گردشگری':['چک‌لیست آماده‌سازی سفر','/tools/travel-checklist/'],
+  'یادگیری و فناوری':['راهنمای استفاده روزمره از هوش مصنوعی','/magazine/using-ai-everyday/'],
+  'دوستی و فعالیت گروهی':['دوستی و ارتباط اجتماعی','/magazine/friendship-and-social-connection/'],
+  'کار، درآمد یا انتقال تجربه':['راهنمای شروع دوباره و انتقال تجربه','#work-money'],
+  'ورزش و طبیعت':['تمرین‌های انعطاف‌پذیری در خانه','/magazine/flexibility-exercises-after-50/'],
+  'هنر و سرگرمی':['فعالیت‌های لذت‌بخش و هدفمند','#plan'],
+  'خانواده و روابط نزدیک':['راهنمای روابط و خانواده','#relationships'],
+  'فعالیت داوطلبانه و کمک به دیگران':['پیدا کردن هدف و مشارکت معنادار','#identity']
+ };
+ function makePlan(data){
+  const challenges=data.challenges, interests=data.interests;
+  const steps=[];
+  if(challenges.includes('هدف و برنامه روزانه')||challenges.includes('تغییر نقش و هویت پس از کار'))steps.push('یک بخش از هویت و تجربه قبلی خود را انتخاب کنید که دوست دارید در شکل تازه‌ای ادامه پیدا کند؛ لازم نیست عنوان شغلی قبلی را تکرار کنید.');
+  if(challenges.includes('تنهایی و ارتباط اجتماعی'))steps.push('یک ارتباط کم‌فشار و منظم انتخاب کنید: تماس هفتگی، دیدار کوتاه، کلاس یا گروهی با علاقه مشترک.');
+  if(challenges.includes('سلامت، انرژی و تحرک'))steps.push('فعالیت بدنی متناسب با توان فعلی را از مقدار کم آغاز کنید؛ اگر محدودیت یا بیماری دارید، نوع فعالیت را با متخصص هماهنگ کنید.');
+  if(challenges.includes('درآمد و امنیت مالی'))steps.push('مهارت‌ها و تجربه‌های قابل ارائه را فهرست کنید و پیش از هر هزینه یا تعهد، یک گزینه کوچک و کم‌ریسک را بررسی کنید.');
+  if(challenges.includes('رابطه با همسر یا خانواده'))steps.push('درباره زمان شخصی، فعالیت مشترک و تقسیم مسئولیت‌ها گفت‌وگویی روشن و بدون سرزنش داشته باشید.');
+  if(challenges.includes('محل زندگی و استقلال'))steps.push('نیازهای خود درباره حریم خصوصی، دسترسی، ایمنی، هزینه و ارتباط اجتماعی را بنویسید و گزینه‌ها را با هم مقایسه کنید.');
+  if(challenges.includes('یادگیری و تجربه‌های تازه'))steps.push('یک مهارت یا تجربه تازه را انتخاب کنید و به جای ثبت‌نام‌های متعدد، با یک جلسه یا تمرین کوتاه آزمایش کنید.');
+  if(!steps.length)steps.push('یک فعالیت ارزشمند را انتخاب کنید و آن را در یک زمان مشخص از هفته قرار دهید.');
+  const energy=data.energy.includes('بازیابی')?'در دو هفته اول، استراحت، خواب و کارهای ضروری را در اولویت بگذارید؛ تنها یک فعالیت سبک و دلخواه اضافه کنید.':data.energy.includes('محدودیت')?'برنامه را با توان و محدودیت واقعی خود هماهنگ کنید و برای فعالیت بدنی یا تغییرات سلامت از راهنمایی متخصص بهره بگیرید.':data.energy.includes('آرام')?'با یک یا دو فعالیت کوتاه در هفته شروع کنید و فقط در صورت احساس آمادگی، مقدار آن را افزایش دهید.':'فعالیت‌ها را متنوع اما متعادل بچینید و بین آن‌ها زمان استراحت بگذارید.';
+  const budget=data.budget.includes('بدون هزینه')?'از گزینه‌های رایگان یا کم‌هزینه شروع کنید: پیاده‌روی، کتابخانه، یادگیری آنلاین، تماس دوستانه و فعالیت‌های محلی.':data.budget.includes('اولویت مالی')?'پیش از انتخاب فعالیت تازه، هزینه‌های ضروری و توان مالی ماهانه را روشن کنید؛ فعلاً تعهد مالی بلندمدت نپذیرید.':'هزینه هر فعالیت را از قبل مشخص کنید و ابتدا آن را در مقیاس کوچک امتحان کنید.';
+  const weekly=[
+   ['یک روز برای خودشناسی','۲۰ دقیقه برای نوشتن اولویت‌ها و انتخاب یک هدف کوچک.'],
+   ['یک روز برای ارتباط','تماس، دیدار یا فعالیتی متناسب با ترجیح اجتماعی شما.'],
+   ['یک روز برای جسم و ذهن','حرکت ملایم یا تمرین ذهنی متناسب با شرایط و توان.'],
+   ['یک روز برای علاقه شخصی',interests[0]?'یک قدم کوچک در مسیر '+interests[0]+' انجام دهید.':'یک فعالیت لذت‌بخش و بدون فشار انتخاب کنید.'],
+   ['یک روز برای تجربه','یک فعالیت تازه را در مقیاس کوچک امتحان کنید.'],
+   ['یک روز برای هدف','یک اقدام مشخص در راستای هدف سه‌ماهه خود انجام دهید.'],
+   ['مرور هفتگی','بررسی کنید چه چیزی انرژی‌بخش، دشوار، پرهزینه یا نیازمند تغییر بود.']
+  ];
+  const urls=new Map();
+  interests.forEach(item=>{if(resources[item])urls.set(resources[item][0],resources[item][1]);});
+  if(challenges.includes('تنهایی و ارتباط اجتماعی'))urls.set('دوستی و ارتباط اجتماعی','/magazine/friendship-and-social-connection/');
+  if(challenges.includes('محل زندگی و استقلال'))urls.set('راهنمای انتخاب زندگی مستقل','/magazine/independent-living-vs-nursing-home/');
+  if(challenges.includes('سلامت، انرژی و تحرک'))urls.set('عادت‌های علمی برای زندگی سالم‌تر','/magazine/secrets-of-aging-well-after-50/');
+  if(challenges.includes('هدف و برنامه روزانه')||challenges.includes('تغییر نقش و هویت پس از کار'))urls.set('برنامه هفتگی زندگی فعال','/tools/weekly-activity/');
+  return {steps,energy,budget,weekly,urls};
+ }
+ form.addEventListener('submit',function(event){
+  event.preventDefault();
+  const stage=$('stage'),energy=$('energy'),time=$('time'),social=$('social'),budget=$('budget');
+  const challenges=all('challenge'),interests=all('interest');
+  if(!stage||!energy||!time||!social||!budget){result.hidden=false;result.textContent='لطفاً به پرسش‌های ضروری پاسخ دهید.';return;}
+  if(interests.length>3){result.hidden=false;result.innerHTML='<p><strong>لطفاً حداکثر سه علاقه را انتخاب کنید تا برنامه متمرکز و عملی بماند.</strong></p>';result.scrollIntoView({behavior:'smooth',block:'nearest'});return;}
+  if(!challenges.length){result.hidden=false;result.innerHTML='<p><strong>لطفاً دست‌کم یک موضوع را که نیازمند توجه است انتخاب کنید.</strong></p>';result.scrollIntoView({behavior:'smooth',block:'nearest'});return;}
+  const data={stage:stage.value,energy:energy.value,time:time.value,social:social.value,budget:budget.value,challenges,interests,goal:form.elements.personalGoal.value.trim()};
+  const plan=makePlan(data);
+  const interestText=interests.length?interests.join('، '):'هنوز علاقه مشخصی انتخاب نشده است';
+  const challengeText=challenges.join('، ');
+  const resourceHTML=Array.from(plan.urls.entries()).map(([label,url])=>'<a href="'+esc(url)+'">'+esc(label)+'</a>').join('');
+  result.innerHTML='<h3>نقشه فصل تازه زندگی شما</h3><div class="priority"><p><strong>مرحله فعلی:</strong> '+esc(data.stage)+'</p><p><strong>موضوع‌های مهم:</strong> '+esc(challengeText)+'</p><p><strong>علاقه‌ها:</strong> '+esc(interestText)+'</p><p><strong>زمان در دسترس:</strong> '+esc(data.time)+'</p><p><strong>شیوه دلخواه:</strong> '+esc(data.social)+'</p></div>'+
+   '<h3>سه اقدام پیشنهادی برای شروع</h3><ol>'+plan.steps.slice(0,3).map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol>'+
+   '<p><strong>تناسب با انرژی و شرایط شما:</strong> '+esc(plan.energy)+'</p><p><strong>تناسب با بودجه:</strong> '+esc(plan.budget)+'</p>'+
+   (data.goal?'<p><strong>تغییری که خودتان انتخاب کرده‌اید:</strong> '+esc(data.goal)+'</p>':'')+
+   '<h3>الگوی هفتگی پیشنهادی</h3><p>این الگو را با زمان '+esc(data.time)+' و ترجیح '+esc(data.social)+' سبک‌تر یا گسترده‌تر کنید؛ لازم نیست همه فعالیت‌ها را در هفته اول انجام دهید.</p><div class="week-grid">'+plan.weekly.map(x=>'<div class="week-card"><strong>'+esc(x[0])+'</strong><p>'+esc(x[1])+'</p></div>').join('')+'</div>'+
+   '<h3>مسیر ۳۰ روزه</h3><ol><li><strong>هفته اول ـ مشاهده:</strong> انرژی، علایق، زمان و محدودیت‌های واقعی خود را بشناسید؛ بدون فشار برای تغییر بزرگ.</li><li><strong>هفته دوم ـ آزمایش:</strong> فقط یک فعالیت یا ارتباط تازه را در مقیاس کوچک امتحان کنید.</li><li><strong>هفته سوم ـ تثبیت:</strong> آنچه برایتان مفید بوده در یک زمان مشخص هفته قرار دهید.</li><li><strong>هفته چهارم ـ بازنگری:</strong> هزینه، انرژی، لذت و امکان ادامه را بسنجید و برای ماه بعد یک هدف واقع‌بینانه تعیین کنید.</li></ol>'+
+   (resourceHTML?'<h3>راهنماها و ابزارهای مرتبط با انتخاب‌های شما</h3><div class="resource-links">'+resourceHTML+'</div>':'')+
+   '<p class="note"><strong>یادآوری:</strong> این خروجی ابزار خودشناسی و برنامه‌ریزی عمومی است، نه تشخیص پزشکی یا روان‌شناختی. اگر غم، اضطراب یا بی‌علاقگی پایدار دارید یا عملکرد روزمره‌تان مختل شده، با متخصص سلامت روان یا پزشک گفت‌وگو کنید. برای تصمیم مالی، شغلی یا محل زندگی نیز اطلاعات و تعهدات را جداگانه بررسی کنید.</p>'+
+   '<div class="tool-actions"><button type="button" id="life-map-print">چاپ یا ذخیره به‌صورت PDF</button><button type="button" class="secondary" id="life-map-copy">کپی متن نقشه</button></div>';
+  result.hidden=false;
+  document.getElementById('life-map-print').addEventListener('click',()=>window.print());
+  document.getElementById('life-map-copy').addEventListener('click',async()=>{
+   const text='نقشه فصل تازه زندگی من\nمرحله: '+data.stage+'\nموضوع‌ها: '+challengeText+'\nعلاقه‌ها: '+interestText+'\nزمان: '+data.time+'\nشیوه: '+data.social+'\nهدف شخصی: '+(data.goal||'ثبت نشده')+'\n\nاقدام‌ها:\n'+plan.steps.join('\n')+'\n\n'+plan.energy+'\n'+plan.budget+'\n\nبرنامه ۳۰ روزه: مشاهده، آزمایش، تثبیت و بازنگری.';
+   const button=document.getElementById('life-map-copy');
+   try{await navigator.clipboard.writeText(text);button.textContent='کپی شد';}catch(e){button.textContent='کپی خودکار در این مرورگر در دسترس نیست؛ می‌توانید متن را چاپ کنید.';}
+  });
+  result.scrollIntoView({behavior:'smooth',block:'start'});
+ });
+ form.addEventListener('reset',()=>{result.hidden=true;result.innerHTML='';});
+})();
+</script>
+
 </main>
 </body>
 </html>
