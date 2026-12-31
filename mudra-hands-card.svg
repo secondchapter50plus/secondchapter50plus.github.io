@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+<title id="title">تمرین مودرا؛ یوگا با دست‌ها</title>
+<desc id="desc">تصویر هنری نزدیک از دستی در حال اجرای مودرای گیان با اتصال آرام انگشت اشاره و شست</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f7f3e9"/><stop offset="1" stop-color="#e7eee5"/></linearGradient>
+ <linearGradient id="skin" x2=".8" y2="1"><stop stop-color="#f2c7a6"/><stop offset="1" stop-color="#d99d7d"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="900" height="600" rx="28" fill="url(#bg)"/>
+<circle cx="730" cy="105" r="115" fill="#c5a66b" opacity=".13"/>
+<circle cx="145" cy="490" r="155" fill="#234b3b" opacity=".06"/>
+<path d="M0 505 Q210 445 390 505 T900 485 V600 H0Z" fill="#dce7d9" opacity=".75"/>
+<ellipse cx="460" cy="510" rx="205" ry="34" fill="#526b54" opacity=".16" filter="url(#shadow)"/>
+<!-- wrist and palm -->
+<path d="M345 590 L350 438 Q322 410 310 365 L275 248 Q267 218 290 207 Q314 196 329 226 L369 313 L361 120 Q359 85 388 82 Q418 80 421 115 L438 285 L447 74 Q449 39 479 40 Q510 41 510 77 L505 282 L532 115 Q538 81 566 88 Q594 95 587 130 L557 300 L602 187 Q615 157 642 170 Q670 183 657 214 L608 356 Q591 407 547 433 L550 590Z" fill="url(#skin)" stroke="#986b54" stroke-width="8" stroke-linejoin="round"/>
+<!-- palm folds -->
+<path d="M365 438 Q420 395 478 404 Q524 410 548 438 M354 351 Q399 372 431 405 M558 329 Q531 365 505 375" fill="none" stroke="#b77e62" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+<!-- index-thumb circle contact -->
+<path d="M328 226 Q345 270 390 306 Q421 332 449 309 Q474 287 452 263 Q430 240 408 258 Q390 274 407 294" fill="none" stroke="#986b54" stroke-width="11" stroke-linecap="round"/>
+<path d="M328 226 Q345 270 390 306 Q421 332 449 309 Q474 287 452 263 Q430 240 408 258" fill="none" stroke="#f5d0b4" stroke-width="5" stroke-linecap="round"/>
+<circle cx="407" cy="294" r="9" fill="#c5a66b"/>
+<path d="M420 352 Q468 370 520 347" fill="none" stroke="#f7ddc8" stroke-width="6" stroke-linecap="round" opacity=".8"/>
+<g fill="#234b3b" opacity=".8"><circle cx="720" cy="390" r="5"/><circle cx="750" cy="410" r="3"/><circle cx="695" cy="430" r="4"/></g>
+<text x="690" y="510" font-family="sans-serif" font-size="27" fill="#234b3b" text-anchor="middle" opacity=".78">MUDRA</text>
+<text x="690" y="543" font-family="sans-serif" font-size="16" fill="#63776a" text-anchor="middle">Yoga in your hands</text>
+</svg>
