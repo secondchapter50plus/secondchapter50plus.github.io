@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 120" role="img" aria-labelledby="title desc">
 <title id="title">Second Chapter 50 Plus</title>
-<desc id="desc">A flourishing tree and a welcoming home connected by a golden path.</desc>
-<circle cx="116" cy="18" r="7" fill="#c5a66b"/>
-<path d="M20 54c-5-10 2-22 14-23 2-12 16-18 26-10 11-3 22 6 20 18 8 8 4 22-7 26-5 5-12 6-19 5H34c-8 0-13-6-14-16Z" fill="#477b50"/>
-<path d="M44 65v29m0-17-13-10m13 3 14-13m-14 29-11-2" fill="none" stroke="#234b3b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M73 51 98 29l26 22M80 48v47h37V48" fill="none" stroke="#234b3b" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M94 95V75h12v20" fill="none" stroke="#234b3b" stroke-width="4" stroke-linejoin="round"/>
-<rect x="84" y="60" width="8" height="8" rx="1.5" fill="#c5a66b"/>
-<path d="M12 106c25-8 49-8 72-3 17 4 31 4 44-2" fill="none" stroke="#c5a66b" stroke-width="5" stroke-linecap="round"/>
+<desc id="desc">A tree whose trunk subtly forms the number two, symbolising a flourishing second chapter.</desc>
+<path d="M69 14c-10-8-25-3-28 9-13-2-23 9-20 21-10 7-8 23 3 28 1 12 14 18 24 12 9 7 22 3 26-7 13 1 22-10 18-22 8-11 1-25-11-27-1-9-6-13-12-14Z" fill="#477b50"/>
+<path d="M39 39c-5-8-1-16 7-19m29 4c8-2 15 3 16 11M28 57c-5 5-3 13 3 16m51-3c7 3 14-1 15-8" fill="none" stroke="#6b986d" stroke-width="3" stroke-linecap="round"/>
+<path d="M68 48c-1 8-7 12-15 16-8 5-12 10-11 17 1 8 8 12 17 12h20" fill="none" stroke="#234b3b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M79 93H53c-7 0-12 4-16 10m42-10c8 0 14 3 19 8" fill="none" stroke="#234b3b" stroke-width="5" stroke-linecap="round"/>
+<path d="M68 48c-1 8-7 12-15 16-8 5-12 10-11 17 1 8 8 12 17 12h20" fill="none" stroke="#c5a66b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 108c19-5 35-6 51-3 18 3 35 3 53-3" fill="none" stroke="#c5a66b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="113" cy="20" r="5" fill="#c5a66b"/>
 </svg>
