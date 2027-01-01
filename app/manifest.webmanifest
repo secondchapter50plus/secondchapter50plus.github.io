@@ -1,0 +1,15 @@
+{
+  "name": "Second Chapter 50 Plus",
+  "short_name": "Second Chapter",
+  "description": "Live more, explore more, connect more.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "/app/",
+  "scope": "/app/",
+  "display": "standalone",
+  "background_color": "#f7f8f5",
+  "theme_color": "#183f32",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
